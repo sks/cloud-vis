@@ -24,6 +24,7 @@ GresonKwan/GO-Claw-2.0
 Hai-Che/NodeJs_Backend_Architecture
 HanSanCoder/hhsblog
 ICEI-PUC-Minas-CC-TI/plmg-cc-ti2-2024-1-g08-organizai
+InsightDataScience/ansible-playbook
 Luke-Rogerson/examplesentences
 MAyang38/dify-on-dingding-go
 MLu2005/photoVault
@@ -38,6 +39,7 @@ OwlbanGroup/AI-POST-QUANTUM-AI-STOCKMARKET
 PSU-Cloud/vsp-benchmark
 PacktPublishing/Ionic-4---Build-iOS-Android-and-Web-Apps-with-Ionic-and-Angular
 Prathamj07/PixInspect
+Quickqare/quickqare-backend
 RobertHochberg/NDBC
 S7AGE/user-service
 SJSU272LabS17/Project-Team-22
@@ -67,6 +69,7 @@ aliyun/pai-python-sdk
 aliyun/tablestore-examples
 allens/s3cab
 alvarowolfx/gcloud-ota-arduino-update
+apache/netbeans
 argoproj-labs/argocd-vault-plugin
 atjiu/pybbs
 aws-samples/mturk-code-samples
@@ -81,11 +84,13 @@ boring-registry/boring-registry
 borisrakovan/dtu-mlops-project
 boscojones/-phonex-AI-
 bytecodeio/google-cloud-function
+casper-gh/AutoTagOwner
 cfjedimaster/fireflyapi
 chris0piper/DotaClipzVideoCreator
 cirello-io/dynamolock
 cockpit-project/bots
 cragkhit/agent-cefr-journal-study
+crossplane-contrib/function-kcl
 cyber-danceeeee/open_im_chat
 datasektionen/yoggi
 dawnvince/SkillAdqBench
@@ -106,6 +111,7 @@ fujiwara/Rin
 fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
 genevieve/leftovers
+glem0/goGetBucket
 golang/playground
 google-marketing-solutions/dgpulse
 googleapis/go-sql-spanner
@@ -116,6 +122,7 @@ imgproxy/imgproxy
 ingenerator/action-gcs-uploader
 jbangdev/jbang-examples
 jbsouthe/MS-Azure-MA-Extension
+jefking/mvp
 jenesis/jenesis-repository
 jessfraz/s3server
 jjconceptos/webapp1
