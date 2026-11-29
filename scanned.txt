@@ -9,6 +9,7 @@ Azure-Samples/AnomalyDetector
 Azure/azure-workload-identity
 BEPb/Vulnerabilities
 BiglySoftware/BiglyBT
+CATaiwan/s3_trigger_to_gcs
 CJackson117/Form-Plugin-NAC
 CSingh26/quiz-app
 CelioFsDev/gravity
@@ -23,6 +24,7 @@ GoogleCloudSamples/client-library-samples
 GresonKwan/GO-Claw-2.0
 Hai-Che/NodeJs_Backend_Architecture
 HanSanCoder/hhsblog
+HighBrightKR/chatter
 ICEI-PUC-Minas-CC-TI/plmg-cc-ti2-2024-1-g08-organizai
 InsightDataScience/ansible-playbook
 Luke-Rogerson/examplesentences
@@ -61,9 +63,11 @@ alexandersimoes/google-cloud-storage-node-boilerplate
 alibabacloud-go/dingtalk
 alibabacloud-go/tea
 alipay/antchain-openapi-prod-sdk
+aliyun/alibabacloud-java-sdk
 aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-maxcompute-data-collectors
 aliyun/aliyun-odps-jdbc
+aliyun/aliyun-openapi-java-sdk
 aliyun/aliyun-oss-java-sdk
 aliyun/data-agent-skill
 aliyun/dingtalk-sdk
@@ -182,17 +186,20 @@ redwanghb/cloud-query
 remko/cloudrun-slog
 riccardopetronio/tesi
 rodrigoncalves/presidente-game
+rosvend/intela
 runtakun/qiita-sample-step-functions
 sahava/multisite-lighthouse-gcp
 sakintoye/search-sdk-java-clone
 samidare-co/Mobile-Shop-Admin
 samsends/cloud-build-badge
+selefra/selefra-provider-aws
 seoulcity/KOPIS_yesshow
 shaq-bracu/NewProof
 sharatsawhney/tesseract
 sony/appsync-client-go
 stealthycoin/chalice-package-canary
 sul-dlss-labs/machine-eyes
+sunrise-standup/sunrise-standup
 tadash10/aws_s3_bucket_security_checker.py
 team-confeti/confeti-api-server
 testingbot/electron-20.2.0
@@ -204,6 +211,7 @@ wdhunter465/lgfc-on-vercel
 weidongxu-microsoft/autorest.java_ci
 wepe/O2O-Coupon-Usage-Forecast
 williamw520/jsoda
+wooorm/npm-high-impact
 xinshao926/nodejs-docs-samples
 xlibb/module-asb
 xnx3/xnx3
