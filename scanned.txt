@@ -26,6 +26,7 @@ HanSanCoder/hhsblog
 ICEI-PUC-Minas-CC-TI/plmg-cc-ti2-2024-1-g08-organizai
 Luke-Rogerson/examplesentences
 MAyang38/dify-on-dingding-go
+MLu2005/photoVault
 MakonDev/HQBot
 MalgorzataVictor/IoTProject
 MerryFairyTalesAD440/UX-UI
@@ -45,6 +46,7 @@ Sumanthka/terraform-basics
 ThreatResponse/poor-webhook
 TorkelV/pokemon-priser
 VanRitzOwen/Speech-to-Text
+X-PLUG/ChatPLUG
 adiom-data/dsync
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
@@ -89,6 +91,7 @@ datasektionen/yoggi
 dawnvince/SkillAdqBench
 dforwardfeed/memo_generator
 dn0/CloudStatusPage
+dromara/domain-admin
 drop-out/Tianchi-Wifi-Positioning
 eclipse-lmos/arc
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
@@ -102,6 +105,7 @@ ftrnyc-o4f-xz/SAPA-PROJECT
 fujiwara/Rin
 fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
+genevieve/leftovers
 golang/playground
 google-marketing-solutions/dgpulse
 googleapis/go-sql-spanner
@@ -129,6 +133,7 @@ lochuung/CareX
 marek5050/AWS_S3_File_Synchronizer
 marklewis01/react-materialui-starter
 marksweb/bq-streamlit
+matheus3santos/Conversor-de-Video-SD-IFPE
 mennanov/limiters
 mercari/datastore
 microsoft/kiota
@@ -146,6 +151,7 @@ nikogura/diagnostic-bot
 oleg-nenashev/workshop-aws-mocks-as-code
 openshift/aws-account-operator
 oracle-samples/modern-app-dev
+oracle-samples/oracle-db-examples
 oracle/aidataplatform-sdk
 oracle/oci-java-sdk
 oracle/oci-service-operator
@@ -156,6 +162,7 @@ patnaikshekhar/KEDA-GCP-PubSub-Sample
 percona/percona-backup-mongodb
 phenobarbital/azure_teambots
 premint/premintbot
+protomaps/go-pmtiles
 rakyll/go-sql-driver-spanner
 redwanghb/cloud-query
 remko/cloudrun-slog
