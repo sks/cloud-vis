@@ -33,6 +33,7 @@ MalgorzataVictor/IoTProject
 MerryFairyTalesAD440/UX-UI
 MicrosoftTranslator/azure-phi3-gpt4-AzureTranslator-playground
 MixinNetwork/ocean.one
+MovieAugur/RottenTomatoes
 NUS-ALSET/lambda-nbconvert
 Nasdanika/ai
 OwlbanGroup/AI-POST-QUANTUM-AI-STOCKMARKET
@@ -55,6 +56,7 @@ ahmedivy/auctions
 ajsib/ajsibley-gallery
 akitaonrails/clash_of_kings_analysis
 alan-kelly-maersk/azure-java-test
+alexalbu001/greenops
 alexandersimoes/google-cloud-storage-node-boilerplate
 alibabacloud-go/dingtalk
 alibabacloud-go/tea
@@ -71,6 +73,7 @@ allens/s3cab
 alvarowolfx/gcloud-ota-arduino-update
 apache/netbeans
 argoproj-labs/argocd-vault-plugin
+artur-oliveira/ctech-poker
 atjiu/pybbs
 aws-samples/mturk-code-samples
 aws-solutions-library-samples/guidance-for-media2cloud-on-aws
@@ -89,6 +92,7 @@ cfjedimaster/fireflyapi
 chris0piper/DotaClipzVideoCreator
 cirello-io/dynamolock
 cockpit-project/bots
+conveyal/gtfs-rt-admin
 cragkhit/agent-cefr-journal-study
 crossplane-contrib/function-kcl
 cyber-danceeeee/open_im_chat
@@ -102,6 +106,7 @@ eclipse-lmos/arc
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 ember-cli-deploy/ember-cli-deploy-s3-index
 emicklei/parzello
+farmhutsoftwareteam/videoadminclientside
 farrelprmn/rel.blue
 fatkulnurk/foundation
 fluxcd/pkg
@@ -140,6 +145,7 @@ lochuung/CareX
 marek5050/AWS_S3_File_Synchronizer
 marklewis01/react-materialui-starter
 marksweb/bq-streamlit
+marlinspike/Grouper
 matheus3santos/Conversor-de-Video-SD-IFPE
 mennanov/limiters
 mercari/datastore
@@ -155,6 +161,7 @@ newrelic/azure-vnet-flow-logs
 nexocrew/3nigm4
 nhd79/Azure-Text-To-Speech-Python
 nikogura/diagnostic-bot
+noahgift/flask-ml-azure-serverless
 oleg-nenashev/workshop-aws-mocks-as-code
 openshift/aws-account-operator
 oracle-samples/modern-app-dev
@@ -188,6 +195,7 @@ stealthycoin/chalice-package-canary
 sul-dlss-labs/machine-eyes
 tadash10/aws_s3_bucket_security_checker.py
 team-confeti/confeti-api-server
+testingbot/electron-20.2.0
 thenielthevis/GATED
 tweag/nix-store-gcs-proxy
 uzbit/puurlee
