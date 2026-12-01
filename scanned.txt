@@ -19,6 +19,7 @@ DP6/media-quality
 DikshantV/PrepBettr
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatform/cloud-run-microservice-template-go
+GoogleCloudPlatform/sapagent
 GoogleCloudPlatform/solutions-gke-autoprovisioning
 GoogleCloudSamples/client-library-samples
 GresonKwan/GO-Claw-2.0
@@ -29,6 +30,7 @@ ICEI-PUC-Minas-CC-TI/plmg-cc-ti2-2024-1-g08-organizai
 IHTSDO/otf-common
 InsightDataScience/ansible-playbook
 IsaiahBideshi/clipx
+JiHongKim98/aws-s3-lambda-image-resizer
 Luke-Rogerson/examplesentences
 MAyang38/dify-on-dingding-go
 MLu2005/photoVault
@@ -71,6 +73,7 @@ alibabacloud-go/maxcompute-20220104
 alibabacloud-go/tea
 alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-java-sdk
+aliyun/alibabacloud-python-sdk-samples
 aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-maxcompute-data-collectors
 aliyun/aliyun-odps-jdbc
@@ -80,6 +83,7 @@ aliyun/data-agent-skill
 aliyun/dingtalk-sdk
 aliyun/pai-python-sdk
 aliyun/tablestore-examples
+aliyunmq/mq-http-samples
 allens/s3cab
 alvarowolfx/gcloud-ota-arduino-update
 apache/netbeans
@@ -136,9 +140,12 @@ googleapis/go-sql-spanner
 gr4per/nmpi
 hashicorp/vault
 hashicorp/vault-plugin-auth-azure
+iamlhs/zhiyu
 igabr/Metis_Projects_Chicago_2017
 imgproxy/imgproxy
 ingenerator/action-gcs-uploader
+inkiebeard/beardos-toolbox
+jairosannvi/jairo
 jbangdev/jbang-examples
 jbsouthe/MS-Azure-MA-Extension
 jefking/mvp
@@ -162,6 +169,7 @@ marklewis01/react-materialui-starter
 marksweb/bq-streamlit
 marlinspike/Grouper
 matheus3santos/Conversor-de-Video-SD-IFPE
+melihcatal/vibench
 memezinga/memegeddon
 mennanov/limiters
 mercari/datastore
