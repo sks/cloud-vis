@@ -61,6 +61,7 @@ TorkelV/pokemon-priser
 VanRitzOwen/Speech-to-Text
 X-PLUG/ChatPLUG
 Yehor-Kovalenko/EmergencyProject
+ZangBean/manga-be
 adiom-data/dsync
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
@@ -77,6 +78,8 @@ alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-java-sdk
 aliyun/alibabacloud-python-sdk-samples
 aliyun/alibabacloud-python-sdk-v2
+aliyun/aliyun-emapreduce-datasources
+aliyun/aliyun-log-java-sdk
 aliyun/aliyun-maxcompute-data-collectors
 aliyun/aliyun-odps-jdbc
 aliyun/aliyun-openapi-java-sdk
@@ -98,12 +101,14 @@ awslabs/aws-cloudmap-prometheus-sd
 ayowilfred95/azure-qr-code-generator
 ayung8/CodeBoard
 ballerina-platform/module-ballerinax-asb
+barnybug/cli53
 basilsajeev987/Scalable_project
 belimitless/dropdash
 bitrise-io/go-xcode
 boring-registry/boring-registry
 borisrakovan/dtu-mlops-project
 boscojones/-phonex-AI-
+buildkite/lifecycled
 bytecodeio/google-cloud-function
 casper-gh/AutoTagOwner
 cfjedimaster/fireflyapi
@@ -122,9 +127,11 @@ dromara/domain-admin
 drop-out/Tianchi-Wifi-Positioning
 eHanlin/common-web-component
 eclipse-lmos/arc
+eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 ember-cli-deploy/ember-cli-deploy-s3-index
 emicklei/parzello
+endomorphosis/ipfs_kit_py
 farmhutsoftwareteam/videoadminclientside
 farrelprmn/rel.blue
 fatkulnurk/foundation
@@ -233,6 +240,7 @@ thenielthevis/GATED
 tj/go-sms
 tomazfernandes/apache-pulsar-messaging-framework
 tweag/nix-store-gcs-proxy
+uBDa1i1/RPMBMqQCW4Y
 ubyssey/ubysseybot
 uzbit/puurlee
 vignesh-gupta/simple-vercel
