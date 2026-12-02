@@ -3,6 +3,7 @@
 0fatal/laf-oss-upload
 23456-Tony-Larrea/aws3-nodejs
 4thel00z/microsoft-crap-that-doesnt-work
+Aaryansi/rosereview-react
 Adventech/sabbath-school-reader
 ArnavDogra/Cognitwin-
 Azure-Samples/AnomalyDetector
@@ -55,6 +56,7 @@ SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
 Sumanthka/terraform-basics
 ThreatResponse/poor-webhook
+Tonypost949/OsintNeoAi2
 TorkelV/pokemon-priser
 VanRitzOwen/Speech-to-Text
 X-PLUG/ChatPLUG
@@ -143,6 +145,7 @@ hashicorp/vault-plugin-auth-azure
 iamlhs/zhiyu
 igabr/Metis_Projects_Chicago_2017
 imgproxy/imgproxy
+infracast/terraform-provider-aws-public
 ingenerator/action-gcs-uploader
 inkiebeard/beardos-toolbox
 jairosannvi/jairo
@@ -202,6 +205,7 @@ percona/percona-backup-mongodb
 phenobarbital/azure_teambots
 premint/premintbot
 protomaps/go-pmtiles
+pvpablo/grocery-store-showcase
 rakyll/go-sql-driver-spanner
 redwanghb/cloud-query
 remko/cloudrun-slog
@@ -229,8 +233,10 @@ thenielthevis/GATED
 tj/go-sms
 tomazfernandes/apache-pulsar-messaging-framework
 tweag/nix-store-gcs-proxy
+ubyssey/ubysseybot
 uzbit/puurlee
 vignesh-gupta/simple-vercel
+voidabhi/golang-scripts
 wdhunter465/lgfc-on-vercel
 weidongxu-microsoft/autorest.java_ci
 wepe/O2O-Coupon-Usage-Forecast
