@@ -89,6 +89,7 @@ SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
 Sudheerbmb/MED24-Web-Application
 Sumanthka/terraform-basics
+TeamDivers/Soar
 The-Wayfinder-Society/wayfinder-app
 ThreatResponse/poor-webhook
 ThreatResponse/serverless-observatory
@@ -149,6 +150,7 @@ aws-solutions-library-samples/guidance-for-media2cloud-on-aws
 aws/aws-ops-wheel
 awslabs/aws-cloudmap-prometheus-sd
 awspring/spring-cloud-aws
+ayimdomnic/GoogleIO-Talk
 ayowilfred95/azure-qr-code-generator
 ayung8/CodeBoard
 backpaper0/spring-boot-sandbox
@@ -201,6 +203,7 @@ eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 ember-cli-deploy/ember-cli-deploy-s3-index
 emicklei/parzello
 endomorphosis/ipfs_kit_py
+equinor/equinor-trading-plotly-dash-template
 erichnp/fiap-soft-arch-order-service
 farmhutsoftwareteam/videoadminclientside
 farrelprmn/rel.blue
@@ -224,6 +227,7 @@ gustjdw/geus-server
 gvart/every-note-persister
 hammad93/hurricane-agent
 hamukazu/primenumber_bot
+hangxie/parquet-tools
 hashicorp/vault
 hashicorp/vault-plugin-auth-azure
 hashicorp/vault-plugin-secrets-azure
@@ -237,6 +241,7 @@ imgproxy/imgproxy
 infracast/terraform-provider-aws-public
 ingenerator/action-gcs-uploader
 inkiebeard/beardos-toolbox
+ixs/tasmota-sml-parser
 jairosannvi/jairo
 jbangdev/jbang-examples
 jbsouthe/MS-Azure-MA-Extension
@@ -260,6 +265,7 @@ kozoy/StackOverFlowAnalysis
 kubernetes-sigs/cloud-provider-azure
 kubernetes-sigs/cluster-api-provider-azure
 kubernetes/test-infra
+kyma-project/cloud-manager
 leccorside/ia-contabil
 leopardslab/nodecloud-gcp-plugin
 lhr0909/lipstick-db
@@ -388,6 +394,7 @@ tkherman/merkle_fs
 tomazfernandes/apache-pulsar-messaging-framework
 trackit/aws-cost-report
 trackit/s3-acl-viewer
+trandiepbang/memo_generator
 trufflesecurity/xsshunter
 tulas75/gparser
 tweag/nix-store-gcs-proxy
