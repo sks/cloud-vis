@@ -37,6 +37,7 @@ DavidIstrati/DynamoDBHelpers
 DikshantV/PrepBettr
 Domalyyy/localstack
 Fintan-contents/spring-crib-notes
+GGIANLUCAA/progetto-roulotte-123
 GainCompliance/game-of-life-service
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatform/cloud-run-microservice-template-go
@@ -60,6 +61,7 @@ JiHongKim98/aws-s3-lambda-image-resizer
 JuneSoftware/indus-gcloud-storage
 LambdaTest/test-at-scale
 Luke-Rogerson/examplesentences
+Lutzi92/JustRAG
 MAyang38/dify-on-dingding-go
 MLu2005/photoVault
 MakonDev/HQBot
@@ -82,6 +84,7 @@ Prathamj07/PixInspect
 Qovery/pleco
 Quickqare/quickqare-backend
 Repo-Rani/learn-agentic-AI
+Riya-te/aws-evershop-cloud-deployment-intership-project
 RobertHochberg/NDBC
 S7AGE/user-service
 SAPikachu/amae-koromo-scripts
@@ -108,6 +111,7 @@ actions-marketplace-validations/chadxz_s3-delete-objects-action
 adiom-data/dsync
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
+aj-arson/azure_search_rag
 ajsib/ajsibley-gallery
 akitaonrails/clash_of_kings_analysis
 alan-kelly-maersk/azure-java-test
@@ -150,6 +154,7 @@ aws-samples/multi-branch-cdk-pipelines
 aws-samples/sbs-iot-data-generator
 aws-solutions-library-samples/guidance-for-media2cloud-on-aws
 aws/aws-ops-wheel
+aws/aws-sam-cli-app-templates
 awslabs/aws-cloudmap-prometheus-sd
 awspring/spring-cloud-aws
 ayimdomnic/GoogleIO-Talk
@@ -177,6 +182,7 @@ checkmo2025/BE
 chris0piper/DotaClipzVideoCreator
 chronologos/roam-to-anki
 cirello-io/dynamolock
+claymodel/aws-sdk-for-android
 cloudfoundry/bosh-bootloader
 cockpit-project/bots
 codesuki/ecs-gen
@@ -307,6 +313,7 @@ mjazwiecki/azure-storage-queue-writer
 mlabouardy/komiser
 mongodb/mongo-tools
 mozamimy/s3-multicloud-backup
+naga-nandyala/azure-cli-pkg-1
 nanovms/ops
 nastadavisranch/hsm-leander
 nathants/git-remote-aws
@@ -337,6 +344,7 @@ pagopa/pn-ss
 parse-community/parse-server-gcs-adapter
 patnaikshekhar/KEDA-GCP-PubSub-Sample
 pedrogalv/mysqlgooglestorage
+pedrokiefer/r53tool
 pendo-io/gcs-s3-sync
 percona/percona-backup-mongodb
 phenobarbital/azure_teambots
