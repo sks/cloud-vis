@@ -63,6 +63,7 @@ JuneSoftware/indus-gcloud-storage
 LambdaTest/test-at-scale
 Luke-Rogerson/examplesentences
 Lutzi92/JustRAG
+MARSfarmCorporation/Flaskapp
 MAyang38/dify-on-dingding-go
 MLu2005/photoVault
 MakonDev/HQBot
@@ -122,8 +123,10 @@ albertorestifo/gulp-gcloud-publish
 alexalbu001/greenops
 alexandersimoes/google-cloud-storage-node-boilerplate
 alexolivier/flight2bq
+alibabacloud-go/computenest-20210601
 alibabacloud-go/dcdn-20180115
 alibabacloud-go/dingtalk
+alibabacloud-go/eflo-20220530
 alibabacloud-go/maxcompute-20220104
 alibabacloud-go/tea
 alipay/antchain-openapi-prod-sdk
@@ -187,6 +190,7 @@ cfjedimaster/fireflyapi
 chartmuseum/storage
 checkmo2025/BE
 chris0piper/DotaClipzVideoCreator
+chrisissin/nana
 chronologos/roam-to-anki
 cirello-io/dynamolock
 claymodel/aws-sdk-for-android
@@ -200,6 +204,7 @@ cragkhit/agent-cefr-journal-study
 crossplane-contrib/function-kcl
 curranjrobertson/CAD-VC
 cyber-danceeeee/open_im_chat
+daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
 dapr/kit
 datasektionen/yoggi
@@ -289,6 +294,7 @@ leccorside/ia-contabil
 leopardslab/nodecloud-gcp-plugin
 lhr0909/lipstick-db
 libaibaia/cloudSec
+lit-monster/PDF-Extraction
 lochuung/CareX
 lokeshgupta1981/Spring-Boot-Examples
 maartenvanvliet/image-resize
