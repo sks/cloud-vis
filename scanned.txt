@@ -38,6 +38,7 @@ DikshantV/PrepBettr
 Domalyyy/localstack
 Fintan-contents/spring-crib-notes
 GGIANLUCAA/progetto-roulotte-123
+GURPREETKAURJETHRA/Perfect-LLM-Model-Finder
 GainCompliance/game-of-life-service
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatform/cloud-run-microservice-template-go
@@ -174,6 +175,7 @@ bitrise-io/go-xcode
 boring-registry/boring-registry
 borisrakovan/dtu-mlops-project
 boscojones/-phonex-AI-
+bosskongna/6610424009_is
 broadinstitute/gcs-to-bigquery-cloud-function
 buildkite/lifecycled
 buildrun-tech/buildrun-encurtador-link-fbr
@@ -223,6 +225,7 @@ erichnp/fiap-soft-arch-order-service
 farmhutsoftwareteam/videoadminclientside
 farrelprmn/rel.blue
 fatkulnurk/foundation
+fazt/nodejs-s3-example
 finn-no/cdn-uploader
 fluxcd/pkg
 fpsacha/zomboid-control-panel
@@ -333,6 +336,7 @@ nikogura/diagnostic-bot
 noahgift/flask-ml-azure-serverless
 nraiden/clone-interpreter
 oleg-nenashev/workshop-aws-mocks-as-code
+openhwfoundation/downloads.openhwgroup.org
 openshift/aws-account-operator
 openshift/installer-aro-wrapper
 openshift/openshift-azure
@@ -389,12 +393,14 @@ seoulcity/KOPIS_yesshow
 sg55kg/coach_app
 shaq-bracu/NewProof
 sharatsawhney/tesseract
+sheikhoque/flink-examples
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
 simmoe/react-blog-template
 sivaprasadreddy/spring-cloud-aws-demo
 sizovs/mustread-data
 sony/appsync-client-go
+spand009/Synergy
 stape-io/request-to-gcs-function
 stealthycoin/chalice-package-canary
 stevenhalase/firearch
