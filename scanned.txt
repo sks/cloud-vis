@@ -74,6 +74,7 @@ MovieAugur/RottenTomatoes
 NUS-ALSET/lambda-nbconvert
 Nasdanika/ai
 Neibce/OnGi
+Nidzj/spring-petclinic-microservices-gcp
 Nuruzzamancse/freeupload
 OwlbanGroup/AI-POST-QUANTUM-AI-STOCKMARKET
 PSU-Cloud/vsp-benchmark
@@ -111,6 +112,7 @@ actions-marketplace-validations/chadxz_s3-delete-objects-action
 adiom-data/dsync
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
+ai-shifu/ai-shifu
 aj-arson/azure_search_rag
 ajsib/ajsibley-gallery
 akitaonrails/clash_of_kings_analysis
@@ -118,6 +120,7 @@ alan-kelly-maersk/azure-java-test
 albertorestifo/gulp-gcloud-publish
 alexalbu001/greenops
 alexandersimoes/google-cloud-storage-node-boilerplate
+alexolivier/flight2bq
 alibabacloud-go/dcdn-20180115
 alibabacloud-go/dingtalk
 alibabacloud-go/maxcompute-20220104
@@ -171,10 +174,12 @@ bitrise-io/go-xcode
 boring-registry/boring-registry
 borisrakovan/dtu-mlops-project
 boscojones/-phonex-AI-
+broadinstitute/gcs-to-bigquery-cloud-function
 buildkite/lifecycled
 buildrun-tech/buildrun-encurtador-link-fbr
 buildrun-tech/buildrun-java-aws-sqs-producer-consumer-exemplo
 bytecodeio/google-cloud-function
+carlozamagni/fastify-google-cloud-storage
 casper-gh/AutoTagOwner
 cfjedimaster/fireflyapi
 chartmuseum/storage
@@ -230,6 +235,7 @@ glem0/goGetBucket
 gobackup/gobackup
 golang/playground
 google-marketing-solutions/dgpulse
+googleapis/go-gorm-spanner
 googleapis/go-sql-spanner
 gr4per/nmpi
 grafana/unused
@@ -299,6 +305,7 @@ marlgrgr/PlaygroundMVC
 marlinspike/Grouper
 mateusmuller/k8s-cluster-spinup
 matheus3santos/Conversor-de-Video-SD-IFPE
+mcksn/ibeere-api
 melihcatal/vibench
 memezinga/memegeddon
 mennanov/limiters
@@ -438,5 +445,6 @@ yiliaomsft/python-deployment
 youngtai/manai-service
 youscan/go-azuremutex
 zerosumpain/SR-Main
+zhuzhaoyun/Molio
 zhyocean/MyBlog
 zxcvbn848/StageIII-WK1-2-AWS
