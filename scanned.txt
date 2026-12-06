@@ -97,6 +97,7 @@ SAPikachu/amae-koromo-scripts
 SIDN/entrada2
 SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
+SawyerHall25/sawyerhall25.github.io
 Siddharthsavaliya/node-common_functionality
 Sudheerbmb/MED24-Web-Application
 Sumanthka/terraform-basics
@@ -275,6 +276,7 @@ infracast/terraform-provider-aws-public
 ingenerator/action-gcs-uploader
 inkiebeard/beardos-toolbox
 ixs/tasmota-sml-parser
+j0taaa/TI2
 jairosannvi/jairo
 jbangdev/jbang-examples
 jbsouthe/MS-Azure-MA-Extension
@@ -400,9 +402,11 @@ sahava/multisite-lighthouse-gcp
 sakintoye/search-sdk-java-clone
 salrashid123/gcp_impersonated_credentials
 salrashid123/gcs_signedurl
+samatt/scraper-boilerplate
 samidare-co/Mobile-Shop-Admin
 samsends/cloud-build-badge
 sankalpjonn/elchapo
+seanno/shutdownhook
 securisec/cliam
 selefra/selefra-provider-aws
 seoulcity/KOPIS_yesshow
@@ -417,6 +421,7 @@ sivaprasadreddy/spring-cloud-aws-demo
 sizovs/mustread-data
 sony/appsync-client-go
 spand009/Synergy
+sriram-65/NodeNest
 stape-io/request-to-gcs-function
 stealthycoin/chalice-package-canary
 stevenhalase/firearch
@@ -435,6 +440,7 @@ thombuchi/ghost-google-cloud-storage
 tj/go-sms
 tkherman/merkle_fs
 tomazfernandes/apache-pulsar-messaging-framework
+tonyxyz/my_little_render_farm
 trackit/aws-cost-report
 trackit/s3-acl-viewer
 trandiepbang/memo_generator
