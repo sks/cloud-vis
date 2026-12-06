@@ -36,10 +36,12 @@ DanielOttodev/GoogleStorage-UploadTutorial
 DavidIstrati/DynamoDBHelpers
 DikshantV/PrepBettr
 Domalyyy/localstack
+EduardoVitorInocencio/mutipleFileUploadToAzureBlobStorage
 Fintan-contents/spring-crib-notes
 GGIANLUCAA/progetto-roulotte-123
 GURPREETKAURJETHRA/Perfect-LLM-Model-Finder
 GainCompliance/game-of-life-service
+GeekTrainer/computer-vision-demo
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatform/cloud-run-microservice-template-go
 GoogleCloudPlatform/dcm2bq
@@ -94,6 +96,7 @@ SAPikachu/amae-koromo-scripts
 SIDN/entrada2
 SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
+Siddharthsavaliya/node-common_functionality
 Sudheerbmb/MED24-Web-Application
 Sumanthka/terraform-basics
 TeamDivers/Soar
@@ -238,6 +241,7 @@ ftrnyc-o4f-xz/SAPA-PROJECT
 fujiwara/Rin
 fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
+gaitonde/my-first-static-web-app
 genevieve/leftovers
 glem0/goGetBucket
 gobackup/gobackup
