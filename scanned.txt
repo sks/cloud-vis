@@ -12,6 +12,7 @@ ArnavDogra/Cognitwin-
 Azure-Samples/AnomalyDetector
 Azure/ARO-RP
 Azure/aztfexport
+Azure/azure-container-networking
 Azure/azure-storage-azcopy
 Azure/azure-workload-identity
 Azure/checkaccess-v2-go-sdk
@@ -182,10 +183,12 @@ boring-registry/boring-registry
 borisrakovan/dtu-mlops-project
 boscojones/-phonex-AI-
 bosskongna/6610424009_is
+brainupgrade-in/sba-dynamodb
 broadinstitute/gcs-to-bigquery-cloud-function
 buildkite/lifecycled
 buildrun-tech/buildrun-encurtador-link-fbr
 buildrun-tech/buildrun-java-aws-sqs-producer-consumer-exemplo
+bytechefhq/bytechef
 bytecodeio/google-cloud-function
 carlozamagni/fastify-google-cloud-storage
 casper-gh/AutoTagOwner
@@ -193,6 +196,7 @@ cfjedimaster/fireflyapi
 chartmuseum/storage
 checkmo2025/BE
 chris0piper/DotaClipzVideoCreator
+chrisbenincasa/berglas-node
 chrisissin/nana
 chronologos/roam-to-anki
 cirello-io/dynamolock
@@ -241,6 +245,7 @@ ftrnyc-o4f-xz/SAPA-PROJECT
 fujiwara/Rin
 fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
+gaboclus/ayudave
 gaitonde/my-first-static-web-app
 genevieve/leftovers
 glem0/goGetBucket
@@ -383,6 +388,7 @@ rancher/aks-operator
 rapidloop/pgmetrics
 redwanghb/cloud-query
 remko/cloudrun-slog
+reugn/go-streams
 riccardopetronio/tesi
 rieckpil/blog-tutorials
 rlworkgroup/benchmarks
@@ -422,6 +428,7 @@ tadash10/aws_s3_bucket_security_checker.py
 team-confeti/confeti-api-server
 team-moabam/moabam-BE
 testingbot/electron-20.2.0
+thanhson1085/python-s3
 thenielthevis/GATED
 thomasdacosta/spring-boot-localstack
 thombuchi/ghost-google-cloud-storage
@@ -457,6 +464,7 @@ yadudoc/cloud_kotta
 yagrxu/aws-solutions
 yangfuhai/jboot
 yankev07/yankev07.github.io
+yelluw/pgsql-aws-s3-backup
 yiliaomsft/python-deployment
 youngtai/manai-service
 youscan/go-azuremutex
