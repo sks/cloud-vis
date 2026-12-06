@@ -71,6 +71,7 @@ MAyang38/dify-on-dingding-go
 MLu2005/photoVault
 MakonDev/HQBot
 MalgorzataVictor/IoTProject
+Maptile1/Maptile
 MerryFairyTalesAD440/UX-UI
 MicroWebStacks/aws-sandbox
 MicrosoftTranslator/azure-phi3-gpt4-AzureTranslator-playground
@@ -98,6 +99,7 @@ SIDN/entrada2
 SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
 SawyerHall25/sawyerhall25.github.io
+Shailender-Youtube/Azure-AI-Agent-Bing
 Siddharthsavaliya/node-common_functionality
 Sudheerbmb/MED24-Web-Application
 Sumanthka/terraform-basics
@@ -159,6 +161,7 @@ aryanator/Reddit-Summarizer
 asaharland/functions-bq-load-job
 astronomer/astro-cli
 atjiu/pybbs
+automate-the-things/go-xkms
 aws-samples/java-on-aws
 aws-samples/mitigating-the-impact-of-database-write-load-with-amazon-sqs
 aws-samples/mturk-code-samples
@@ -289,6 +292,7 @@ jlaham/audio-2-text
 jlcoto/elections_lambda_api
 jnan806/ddns-golang
 jordanbean-msft/keyvault-java
+josehui/BBowl-API-Portal
 just-chillin/ImageRunner
 kakao-tech-campus-2nd-step3/Team13_BE
 keitakn/go-cognito-lambda
@@ -302,6 +306,7 @@ kubernetes-sigs/cluster-api-provider-azure
 kubernetes/test-infra
 kyma-project/cloud-manager
 leccorside/ia-contabil
+legit-platform/quorum-key-manager-old
 leopardslab/nodecloud-gcp-plugin
 lhr0909/lipstick-db
 libaibaia/cloudSec
@@ -400,6 +405,7 @@ rosvend/intela
 runtakun/qiita-sample-step-functions
 sahava/multisite-lighthouse-gcp
 sakintoye/search-sdk-java-clone
+salimcodes/AIVerse-BySalim
 salrashid123/gcp_impersonated_credentials
 salrashid123/gcs_signedurl
 samatt/scraper-boilerplate
