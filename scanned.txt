@@ -58,6 +58,7 @@ HuyAtreides/9gag-clone
 ICEI-PUC-Minas-CC-TI/plmg-cc-ti2-2024-1-g08-organizai
 IHTSDO/otf-common
 IHTSDO/snowstorm
+InnovacionApplusCaribe/cloudhub
 InsightDataScience/ansible-playbook
 IsaiahBideshi/clipx
 JECT-Study/PICK-O-Server
@@ -77,6 +78,7 @@ MicroWebStacks/aws-sandbox
 MicrosoftTranslator/azure-phi3-gpt4-AzureTranslator-playground
 MixinNetwork/ocean.one
 MovieAugur/RottenTomatoes
+MxJ3lany/ExtractionFiles
 NUS-ALSET/lambda-nbconvert
 Nasdanika/ai
 Neibce/OnGi
@@ -230,6 +232,7 @@ divvun/lang-sme-ml-swe
 dn0/CloudStatusPage
 dromara/domain-admin
 drop-out/Tianchi-Wifi-Positioning
+duc30012001/viettel-test-upload
 eHanlin/common-web-component
 eclipse-lmos/arc
 eduardoevaristoam/midia-indoor-pi4
@@ -319,6 +322,7 @@ lochuung/CareX
 lokeshgupta1981/Spring-Boot-Examples
 maartenvanvliet/image-resize
 madani301/PPE-Detection-AWS-Rekognition
+maddoudou22/repo-aws-sdk-java
 magodo/aztft
 makeomatic/ms-files-gce
 makhijanaresh/aws-integration-with-spring-boot
