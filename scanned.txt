@@ -121,6 +121,7 @@ actions-marketplace-validations/chadxz_s3-delete-objects-action
 adiom-data/dsync
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
+ahmetb/zone-printer
 ai-shifu/ai-shifu
 aj-arson/azure_search_rag
 ajsib/ajsibley-gallery
@@ -251,6 +252,7 @@ fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
 gaboclus/ayudave
 gaitonde/my-first-static-web-app
+gcpug/hake
 genevieve/leftovers
 glem0/goGetBucket
 gobackup/gobackup
@@ -293,6 +295,7 @@ jlcoto/elections_lambda_api
 jnan806/ddns-golang
 jordanbean-msft/keyvault-java
 josehui/BBowl-API-Portal
+jsreport/jsreport-azure-storage
 just-chillin/ImageRunner
 kakao-tech-campus-2nd-step3/Team13_BE
 keitakn/go-cognito-lambda
@@ -308,6 +311,7 @@ kyma-project/cloud-manager
 leccorside/ia-contabil
 legit-platform/quorum-key-manager-old
 leopardslab/nodecloud-gcp-plugin
+lhagemann/jenkins-oci-plugin
 lhr0909/lipstick-db
 libaibaia/cloudSec
 lit-monster/PDF-Extraction
@@ -343,6 +347,7 @@ mitu217/gcf-ffmpeg-example
 mjazwiecki/azure-storage-queue-reader
 mjazwiecki/azure-storage-queue-writer
 mlabouardy/komiser
+mojammadmahdi/tts-api-for-n8n
 mongodb/mongo-tools
 mozamimy/s3-multicloud-backup
 naga-nandyala/azure-cli-pkg-1
@@ -413,6 +418,7 @@ samidare-co/Mobile-Shop-Admin
 samsends/cloud-build-badge
 sankalpjonn/elchapo
 seanno/shutdownhook
+sebastian-meier/LoCobSS-text-profanity
 securisec/cliam
 selefra/selefra-provider-aws
 seoulcity/KOPIS_yesshow
@@ -458,6 +464,7 @@ uBDa1i1/RPMBMqQCW4Y
 ubyssey/ubysseybot
 uzbit/puurlee
 venu-gopal-myneni/aws_and_associates
+videlalvaro/upload_image
 vignesh-gupta/simple-vercel
 voidabhi/golang-scripts
 wdhunter465/lgfc-on-vercel
