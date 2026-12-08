@@ -109,6 +109,7 @@ TeamDivers/Soar
 The-Wayfinder-Society/wayfinder-app
 ThreatResponse/poor-webhook
 ThreatResponse/serverless-observatory
+TomAPU/syz-logparser
 Tonypost949/OsintNeoAi2
 TorkelV/pokemon-priser
 UKHomeOffice/hocs-audit
@@ -214,6 +215,7 @@ codesuki/ecs-gen
 concourse/registry-image-resource
 conveyal/gtfs-rt-admin
 covermymeds/azure-key-vault-agent
+covidsafe-fyi/covidsafe
 cragkhit/agent-cefr-journal-study
 crossplane-contrib/function-kcl
 curranjrobertson/CAD-VC
@@ -224,6 +226,7 @@ dapr/kit
 datasektionen/yoggi
 dawnvince/SkillAdqBench
 dcominottim/tdc-conn-2021-ritchie-spring-app
+deni12345/dae-services
 deviceinsight/kafkactl-plugins
 devtbit/tg-scrapper
 dforwardfeed/memo_generator
@@ -249,6 +252,7 @@ fazt/nodejs-s3-example
 finn-no/cdn-uploader
 fluxcd/pkg
 fpsacha/zomboid-control-panel
+fslabs/azure-blob-storage-check-exists
 ftrnyc-o4f-xz/SAPA-PROJECT
 fujiwara/Rin
 fyfsxkh/TokBrain
@@ -265,6 +269,7 @@ googleapis/go-gorm-spanner
 googleapis/go-sql-spanner
 gr4per/nmpi
 grafana/unused
+gustavoeguedes/sqs
 gustjdw/geus-server
 gvart/every-note-persister
 hammad93/hurricane-agent
@@ -305,6 +310,7 @@ keitakn/go-cognito-lambda
 kelseyhightower/gif-maker
 kengonakajima/snippets
 kmturley/ffmpeg-cloud-functions
+knatarajan-lab/dqd-python
 knownasilya/ember-cli-deploy-gcloud-storage
 kozoy/StackOverFlowAnalysis
 kubernetes-sigs/cloud-provider-azure
@@ -364,6 +370,7 @@ nexocrew/3nigm4
 nginx/nginx-asg-sync
 nhd79/Azure-Text-To-Speech-Python
 nikogura/diagnostic-bot
+nikolsky/meeting-cadmus
 noahgift/flask-ml-azure-serverless
 nraiden/clone-interpreter
 oleg-nenashev/workshop-aws-mocks-as-code
@@ -395,6 +402,7 @@ plasma-umass/coz
 podaac/swodlr-api
 prakcoin/NeuraBeat
 premint/premintbot
+prgrms-aibe-devcourse/AIBE4_Project2_Team3_3ntity_BE
 protomaps/go-pmtiles
 pulsar-edit/package-frontend
 pvpablo/grocery-store-showcase
