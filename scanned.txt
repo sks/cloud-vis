@@ -22,6 +22,7 @@ Azure/kubernetes-kms
 Azure/secrets-store-csi-driver-provider-azure
 BEPb/Vulnerabilities
 BiglySoftware/BiglyBT
+BuffMcBigHuge/ComfyClaw
 CATaiwan/s3_trigger_to_gcs
 CJackson117/Form-Plugin-NAC
 CMSgov/ab2d
@@ -105,6 +106,7 @@ Shailender-Youtube/Azure-AI-Agent-Bing
 Siddharthsavaliya/node-common_functionality
 Sudheerbmb/MED24-Web-Application
 Sumanthka/terraform-basics
+SuperMuel/Syncademic
 TeamDivers/Soar
 The-Wayfinder-Society/wayfinder-app
 ThreatResponse/poor-webhook
@@ -179,6 +181,7 @@ awspring/spring-cloud-aws
 ayimdomnic/GoogleIO-Talk
 ayowilfred95/azure-qr-code-generator
 ayung8/CodeBoard
+backblaze-b2-samples/backblaze-frameio
 backpaper0/spring-boot-sandbox
 ballerina-platform/module-ballerinax-asb
 banzaicloud/pipeline
@@ -306,6 +309,7 @@ josehui/BBowl-API-Portal
 jsreport/jsreport-azure-storage
 just-chillin/ImageRunner
 kakao-tech-campus-2nd-step3/Team13_BE
+kavyanshops/meteorpath_skybreakers
 keitakn/go-cognito-lambda
 kelseyhightower/gif-maker
 kengonakajima/snippets
@@ -315,6 +319,7 @@ knownasilya/ember-cli-deploy-gcloud-storage
 kozoy/StackOverFlowAnalysis
 kubernetes-sigs/cloud-provider-azure
 kubernetes-sigs/cluster-api-provider-azure
+kubernetes/autoscaler
 kubernetes/test-infra
 kyma-project/cloud-manager
 leccorside/ia-contabil
@@ -381,6 +386,7 @@ openshift/openshift-azure
 oracle-samples/modern-app-dev
 oracle-samples/oracle-db-examples
 oracle/aidataplatform-sdk
+oracle/oci-go-sdk
 oracle/oci-java-sdk
 oracle/oci-service-operator
 oracle/terraform-provider-oci
