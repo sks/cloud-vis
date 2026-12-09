@@ -8,6 +8,7 @@ AdRoll/getbox
 AdityaPratap1/maskup
 Adventech/sabbath-school-reader
 AirStair/eye
+Alonso-del-Arte/toy-examples
 ArnavDogra/Cognitwin-
 Azure-Samples/AnomalyDetector
 Azure/ARO-RP
@@ -27,6 +28,7 @@ CATaiwan/s3_trigger_to_gcs
 CJackson117/Form-Plugin-NAC
 CMSgov/ab2d
 CSingh26/quiz-app
+CarlosQuintana1/grieta-app
 CelioFsDev/gravity
 ChanHsing1972/o2o-coupon-usage-forecast
 ChristofferNissen/helmper
@@ -65,6 +67,8 @@ IsaiahBideshi/clipx
 JECT-Study/PICK-O-Server
 JiHongKim98/aws-s3-lambda-image-resizer
 JuneSoftware/indus-gcloud-storage
+KiboSoftware/s3-azure-sync
+LXJ0000/go-chat
 LambdaTest/test-at-scale
 Luke-Rogerson/examplesentences
 Lutzi92/JustRAG
@@ -246,6 +250,7 @@ eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 ember-cli-deploy/ember-cli-deploy-s3-index
 emicklei/parzello
 endomorphosis/ipfs_kit_py
+ep-infosec/50_google_android-uiconductor
 equinor/equinor-trading-plotly-dash-template
 erichnp/fiap-soft-arch-order-service
 farmhutsoftwareteam/videoadminclientside
@@ -272,6 +277,7 @@ googleapis/go-gorm-spanner
 googleapis/go-sql-spanner
 gr4per/nmpi
 grafana/unused
+gulshanrana10/Audio-Profanity-Filter
 gustavoeguedes/sqs
 gustjdw/geus-server
 gvart/every-note-persister
@@ -288,6 +294,7 @@ i001962/eld_sipmath_rest_api
 iamlhs/zhiyu
 igabr/Metis_Projects_Chicago_2017
 imgproxy/imgproxy
+infraboard/cmdb
 infracast/terraform-provider-aws-public
 ingenerator/action-gcs-uploader
 inkiebeard/beardos-toolbox
@@ -420,6 +427,7 @@ redwanghb/cloud-query
 remko/cloudrun-slog
 reugn/go-streams
 riccardopetronio/tesi
+rickyriled/data_engineering_project_1
 rieckpil/blog-tutorials
 rlworkgroup/benchmarks
 rodrigoncalves/presidente-game
