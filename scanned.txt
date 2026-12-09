@@ -8,6 +8,7 @@ AdRoll/getbox
 AdityaPratap1/maskup
 Adventech/sabbath-school-reader
 AirStair/eye
+AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
 ArnavDogra/Cognitwin-
 Azure-Samples/AnomalyDetector
@@ -34,6 +35,7 @@ ChanHsing1972/o2o-coupon-usage-forecast
 ChristofferNissen/helmper
 CloudTechDevOps/lambda-
 DEFRA/ffc-pay-report-generator
+DEFRA/ffc-pay-submission
 DP6/media-quality
 DP6/penguin-datalayer-collect
 DanielOttodev/GoogleStorage-UploadTutorial
@@ -128,6 +130,7 @@ Yehor-Kovalenko/EmergencyProject
 ZangBean/manga-be
 actions-marketplace-validations/chadxz_s3-delete-objects-action
 adiom-data/dsync
+adobe/node-httptransfer
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
 ahmetb/zone-printer
@@ -192,6 +195,7 @@ banzaicloud/pipeline
 barnybug/cli53
 basilsajeev987/Scalable_project
 bayukharisma146/Project-Cafe-JendralLeVeteran
+bbachi/spring-boot-gcp-pubsub
 belimitless/dropdash
 bitrise-io/go-xcode
 boring-registry/boring-registry
@@ -230,6 +234,7 @@ cyber-danceeeee/open_im_chat
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
 dapr/kit
+darrenyao/dingtalk-agent-sdk
 datasektionen/yoggi
 dawnvince/SkillAdqBench
 dcominottim/tdc-conn-2021-ritchie-spring-app
@@ -247,6 +252,7 @@ eHanlin/common-web-component
 eclipse-lmos/arc
 eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
+elefeint/examples
 ember-cli-deploy/ember-cli-deploy-s3-index
 emicklei/parzello
 endomorphosis/ipfs_kit_py
@@ -301,6 +307,7 @@ inkiebeard/beardos-toolbox
 ixs/tasmota-sml-parser
 j0taaa/TI2
 jairosannvi/jairo
+japananh/lift-tracker-api
 jbangdev/jbang-examples
 jbsouthe/MS-Azure-MA-Extension
 jefking/mvp
@@ -372,6 +379,7 @@ mlabouardy/komiser
 mojammadmahdi/tts-api-for-n8n
 mongodb/mongo-tools
 mozamimy/s3-multicloud-backup
+mtougeron/k8s-pvc-tagger
 naga-nandyala/azure-cli-pkg-1
 nanovms/ops
 nastadavisranch/hsm-leander
