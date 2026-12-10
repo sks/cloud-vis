@@ -11,6 +11,7 @@ AirStair/eye
 AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
 ArnavDogra/Cognitwin-
+Avradip08/spring-boot-aws
 Azure-Samples/AnomalyDetector
 Azure/ARO-RP
 Azure/aztfexport
@@ -83,6 +84,7 @@ Maptile1/Maptile
 MerryFairyTalesAD440/UX-UI
 MicroWebStacks/aws-sandbox
 MicrosoftTranslator/azure-phi3-gpt4-AzureTranslator-playground
+MisaelAguir/NicoGo
 MixinNetwork/ocean.one
 MovieAugur/RottenTomatoes
 MxJ3lany/ExtractionFiles
@@ -128,6 +130,7 @@ X-PLUG/ChatPLUG
 XenitAB/azcagit
 Yehor-Kovalenko/EmergencyProject
 ZangBean/manga-be
+actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 actions-marketplace-validations/chadxz_s3-delete-objects-action
 adiom-data/dsync
 adobe/node-httptransfer
@@ -222,6 +225,7 @@ cirello-io/dynamolock
 claymodel/aws-sdk-for-android
 cloudfoundry/bosh-bootloader
 cockpit-project/bots
+code-butter/blog
 codesuki/ecs-gen
 concourse/registry-image-resource
 conveyal/gtfs-rt-admin
@@ -239,6 +243,7 @@ datasektionen/yoggi
 dawnvince/SkillAdqBench
 dcominottim/tdc-conn-2021-ritchie-spring-app
 deni12345/dae-services
+dev-supporter/snowstorm
 deviceinsight/kafkactl-plugins
 devtbit/tg-scrapper
 dforwardfeed/memo_generator
@@ -273,6 +278,7 @@ fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
 gaboclus/ayudave
 gaitonde/my-first-static-web-app
+gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 genevieve/leftovers
 glem0/goGetBucket
