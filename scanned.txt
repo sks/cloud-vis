@@ -69,9 +69,11 @@ InsightDataScience/ansible-playbook
 IsaiahBideshi/clipx
 JECT-Study/PICK-O-Server
 JiHongKim98/aws-s3-lambda-image-resizer
+Jlightdevops/gooogle-cloud-java
 JuneSoftware/indus-gcloud-storage
 KiboSoftware/s3-azure-sync
 LXJ0000/go-chat
+LachlanWallbri/BellaBot
 LambdaTest/test-at-scale
 Luke-Rogerson/examplesentences
 Lutzi92/JustRAG
@@ -169,6 +171,7 @@ aliyun/tablestore-examples
 aliyunmq/mq-http-samples
 allens/s3cab
 alvarowolfx/gcloud-ota-arduino-update
+aosterloh/latte-detector
 apache/netbeans
 argoproj-labs/argocd-vault-plugin
 artur-oliveira/ctech-poker
@@ -278,6 +281,7 @@ fyfsxkh/TokBrain
 gSchool/aws-s3-sdk-node-example
 gaboclus/ayudave
 gaitonde/my-first-static-web-app
+ganning127/demo
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 genevieve/leftovers
@@ -337,6 +341,7 @@ kmturley/ffmpeg-cloud-functions
 knatarajan-lab/dqd-python
 knownasilya/ember-cli-deploy-gcloud-storage
 kozoy/StackOverFlowAnalysis
+kubenav/kubenav
 kubernetes-sigs/cloud-provider-azure
 kubernetes-sigs/cluster-api-provider-azure
 kubernetes/autoscaler
@@ -410,6 +415,7 @@ oracle/aidataplatform-sdk
 oracle/oci-go-sdk
 oracle/oci-java-sdk
 oracle/oci-service-operator
+oracle/oracle-db-appdev-monitoring
 oracle/terraform-provider-oci
 oshyshko/uio
 outsideris/citizen
@@ -475,6 +481,7 @@ sony/appsync-client-go
 spand009/Synergy
 sriram-65/NodeNest
 stape-io/request-to-gcs-function
+steadytaha/HiringAgent
 stealthycoin/chalice-package-canary
 stevenhalase/firearch
 straightbackward/Twitter-interactions-graph
@@ -525,6 +532,7 @@ yangfuhai/jboot
 yankev07/yankev07.github.io
 yelluw/pgsql-aws-s3-backup
 yiliaomsft/python-deployment
+yonjukyu/Flugzeug
 youngtai/manai-service
 youscan/go-azuremutex
 zerosumpain/SR-Main
