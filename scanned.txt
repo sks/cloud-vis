@@ -94,6 +94,7 @@ NUS-ALSET/lambda-nbconvert
 Nasdanika/ai
 Neibce/OnGi
 Nidzj/spring-petclinic-microservices-gcp
+Nurfaizo/ml-web-api-service
 Nuruzzamancse/freeupload
 OwlbanGroup/AI-POST-QUANTUM-AI-STOCKMARKET
 PSU-Cloud/vsp-benchmark
@@ -114,6 +115,7 @@ Sathyasri1/oci-java-sdk
 SawyerHall25/sawyerhall25.github.io
 Shailender-Youtube/Azure-AI-Agent-Bing
 Siddharthsavaliya/node-common_functionality
+StartHua/Comfyui_ALY
 Sudheerbmb/MED24-Web-Application
 Sumanthka/terraform-basics
 SuperMuel/Syncademic
@@ -124,6 +126,7 @@ ThreatResponse/serverless-observatory
 TomAPU/syz-logparser
 Tonypost949/OsintNeoAi2
 TorkelV/pokemon-priser
+UCSB-CS-RACELab/jetty-examples
 UKHomeOffice/hocs-audit
 VanRitzOwen/Speech-to-Text
 VictorCallejas/FB_MMHM
@@ -144,6 +147,7 @@ aj-arson/azure_search_rag
 ajsib/ajsibley-gallery
 akitaonrails/clash_of_kings_analysis
 alan-kelly-maersk/azure-java-test
+albertagung/jquery_admin_panel
 albertorestifo/gulp-gcloud-publish
 alexalbu001/greenops
 alexandersimoes/google-cloud-storage-node-boilerplate
@@ -156,6 +160,7 @@ alibabacloud-go/maxcompute-20220104
 alibabacloud-go/tea
 alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-java-sdk
+aliyun/alibabacloud-oss-python-sdk-v2
 aliyun/alibabacloud-python-sdk-samples
 aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-emapreduce-datasources
@@ -218,6 +223,7 @@ bytecodeio/google-cloud-function
 carlozamagni/fastify-google-cloud-storage
 casper-gh/AutoTagOwner
 cfjedimaster/fireflyapi
+chanan/AwsConsole
 chartmuseum/storage
 checkmo2025/BE
 chris0piper/DotaClipzVideoCreator
@@ -337,6 +343,7 @@ kavyanshops/meteorpath_skybreakers
 keitakn/go-cognito-lambda
 kelseyhightower/gif-maker
 kengonakajima/snippets
+kentik/ktranslate
 kmturley/ffmpeg-cloud-functions
 knatarajan-lab/dqd-python
 knownasilya/ember-cli-deploy-gcloud-storage
@@ -505,6 +512,7 @@ trackit/s3-acl-viewer
 trandiepbang/memo_generator
 trek10inc/awsets
 trufflesecurity/xsshunter
+tuenti/secrets-manager
 tulas75/gparser
 tweag/nix-store-gcs-proxy
 uBDa1i1/RPMBMqQCW4Y
