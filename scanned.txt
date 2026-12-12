@@ -10,6 +10,7 @@ Adventech/sabbath-school-reader
 AirStair/eye
 AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
+Anning01/ComicTweets
 ArnavDogra/Cognitwin-
 Avradip08/spring-boot-aws
 Azure-Samples/AnomalyDetector
@@ -176,6 +177,7 @@ aliyun/tablestore-examples
 aliyunmq/mq-http-samples
 allens/s3cab
 alvarowolfx/gcloud-ota-arduino-update
+ammbra/interactive-ai-holograms
 aosterloh/latte-detector
 apache/netbeans
 argoproj-labs/argocd-vault-plugin
@@ -224,6 +226,7 @@ carlozamagni/fastify-google-cloud-storage
 casper-gh/AutoTagOwner
 cfjedimaster/fireflyapi
 chanan/AwsConsole
+chaosblade-io/cloud-native-maturity-evaluate
 chartmuseum/storage
 checkmo2025/BE
 chris0piper/DotaClipzVideoCreator
@@ -266,6 +269,7 @@ eHanlin/common-web-component
 eclipse-lmos/arc
 eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
+elastic/apm-aws-lambda
 elefeint/examples
 ember-cli-deploy/ember-cli-deploy-s3-index
 emicklei/parzello
@@ -340,6 +344,7 @@ jsreport/jsreport-azure-storage
 just-chillin/ImageRunner
 kakao-tech-campus-2nd-step3/Team13_BE
 kavyanshops/meteorpath_skybreakers
+kayac/nopaste
 keitakn/go-cognito-lambda
 kelseyhightower/gif-maker
 kengonakajima/snippets
@@ -470,6 +475,7 @@ samatt/scraper-boilerplate
 samidare-co/Mobile-Shop-Admin
 samsends/cloud-build-badge
 sankalpjonn/elchapo
+sararob/video-intelligence-demo
 seanno/shutdownhook
 sebastian-meier/LoCobSS-text-profanity
 securisec/cliam
@@ -479,6 +485,7 @@ sg55kg/coach_app
 shaq-bracu/NewProof
 sharatsawhney/tesseract
 sheikhoque/flink-examples
+shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
 simmoe/react-blog-template
@@ -492,6 +499,7 @@ steadytaha/HiringAgent
 stealthycoin/chalice-package-canary
 stevenhalase/firearch
 straightbackward/Twitter-interactions-graph
+stripmall-software/imaginary
 sul-dlss-labs/machine-eyes
 sunilshenoy/image-resize-googlecloud
 sunrise-standup/sunrise-standup
