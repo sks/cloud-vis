@@ -9,6 +9,7 @@ AdityaPratap1/maskup
 Adventech/sabbath-school-reader
 AirStair/eye
 AlibabaCloudDocs/llm_learning
+AliyunContainerService/ack-ram-tool
 Alonso-del-Arte/toy-examples
 Anning01/ComicTweets
 ArnavDogra/Cognitwin-
@@ -51,6 +52,7 @@ GURPREETKAURJETHRA/Perfect-LLM-Model-Finder
 GainCompliance/game-of-life-service
 GeekTrainer/computer-vision-demo
 GoogleCloudPlatform/alloydb-go-connector
+GoogleCloudPlatform/bigquery-utils
 GoogleCloudPlatform/cloud-run-microservice-template-go
 GoogleCloudPlatform/dcm2bq
 GoogleCloudPlatform/sapagent
@@ -164,6 +166,7 @@ aliyun/alibabacloud-java-sdk
 aliyun/alibabacloud-oss-python-sdk-v2
 aliyun/alibabacloud-python-sdk-samples
 aliyun/alibabacloud-python-sdk-v2
+aliyun/aliyun-datahub-sdk-python
 aliyun/aliyun-emapreduce-datasources
 aliyun/aliyun-log-java-sdk
 aliyun/aliyun-maxcompute-data-collectors
@@ -344,6 +347,7 @@ jsreport/jsreport-azure-storage
 just-chillin/ImageRunner
 kakao-tech-campus-2nd-step3/Team13_BE
 kavyanshops/meteorpath_skybreakers
+kayac/ecspresso
 kayac/nopaste
 keitakn/go-cognito-lambda
 kelseyhightower/gif-maker
@@ -401,6 +405,7 @@ mjazwiecki/azure-storage-queue-writer
 mlabouardy/komiser
 mojammadmahdi/tts-api-for-n8n
 mongodb/mongo-tools
+mootoday/ghost-v3-google-cloud-storage
 mozamimy/s3-multicloud-backup
 mtougeron/k8s-pvc-tagger
 naga-nandyala/azure-cli-pkg-1
@@ -436,6 +441,7 @@ pagopa/pn-downtime-logs
 pagopa/pn-ec
 pagopa/pn-ss
 parse-community/parse-server-gcs-adapter
+patcito/nextjob
 patnaikshekhar/KEDA-GCP-PubSub-Sample
 pedrogalv/mysqlgooglestorage
 pedrokiefer/r53tool
@@ -511,6 +517,7 @@ thanhson1085/python-s3
 thenielthevis/GATED
 thomasdacosta/spring-boot-localstack
 thombuchi/ghost-google-cloud-storage
+tink-crypto/tink-java-gcpkms
 tj/go-sms
 tkherman/merkle_fs
 tomazfernandes/apache-pulsar-messaging-framework
@@ -524,6 +531,7 @@ tuenti/secrets-manager
 tulas75/gparser
 tweag/nix-store-gcs-proxy
 uBDa1i1/RPMBMqQCW4Y
+uber/assume-role-cli
 ubyssey/ubysseybot
 uzbit/puurlee
 venu-gopal-myneni/aws_and_associates
