@@ -46,6 +46,7 @@ DavidIstrati/DynamoDBHelpers
 DikshantV/PrepBettr
 Domalyyy/localstack
 EduardoVitorInocencio/mutipleFileUploadToAzureBlobStorage
+FJVicVel03/Semi1-A-2S2025-Grupo5-Practica2
 Fintan-contents/spring-crib-notes
 GGIANLUCAA/progetto-roulotte-123
 GURPREETKAURJETHRA/Perfect-LLM-Model-Finder
@@ -67,6 +68,7 @@ HuyAtreides/9gag-clone
 ICEI-PUC-Minas-CC-TI/plmg-cc-ti2-2024-1-g08-organizai
 IHTSDO/otf-common
 IHTSDO/snowstorm
+ITSophiaXu/BondBuddy
 InnovacionApplusCaribe/cloudhub
 InsightDataScience/ansible-playbook
 IsaiahBideshi/clipx
@@ -140,6 +142,7 @@ Yehor-Kovalenko/EmergencyProject
 ZangBean/manga-be
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 actions-marketplace-validations/chadxz_s3-delete-objects-action
+adhocteam/rds2conn
 adiom-data/dsync
 adobe/node-httptransfer
 agranig/rtpengine-google-speech2text
@@ -243,6 +246,7 @@ cockpit-project/bots
 code-butter/blog
 codesuki/ecs-gen
 concourse/registry-image-resource
+conlan/book-scanner
 conveyal/gtfs-rt-admin
 covermymeds/azure-key-vault-agent
 covidsafe-fyi/covidsafe
@@ -316,6 +320,7 @@ hangxie/parquet-tools
 hashicorp/vault
 hashicorp/vault-plugin-auth-azure
 hashicorp/vault-plugin-secrets-azure
+he1ght/NMT_Serving
 henriblancke/neural-chat
 hortonworks/cloud-haunter
 hyphmongo/deepcurator
@@ -362,6 +367,7 @@ kubernetes-sigs/cloud-provider-azure
 kubernetes-sigs/cluster-api-provider-azure
 kubernetes/autoscaler
 kubernetes/test-infra
+kufu-ai/gocat
 kyma-project/cloud-manager
 leccorside/ia-contabil
 legit-platform/quorum-key-manager-old
@@ -481,6 +487,7 @@ samatt/scraper-boilerplate
 samidare-co/Mobile-Shop-Admin
 samsends/cloud-build-badge
 sankalpjonn/elchapo
+sar99/SPS20-HobbyMatcher
 sararob/video-intelligence-demo
 seanno/shutdownhook
 sebastian-meier/LoCobSS-text-profanity
@@ -542,6 +549,7 @@ wdhunter465/lgfc-on-vercel
 webdevops/azure-metrics-exporter
 weidongxu-microsoft/autorest.java_ci
 wepe/O2O-Coupon-Usage-Forecast
+williamtrindade/google-cloud-spring-boot-microservices-course
 williamw520/jsoda
 wooorm/npm-high-impact
 woowacourse-teams/2025-Fit-toring
