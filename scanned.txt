@@ -198,6 +198,7 @@ aws-samples/java-on-aws
 aws-samples/mitigating-the-impact-of-database-write-load-with-amazon-sqs
 aws-samples/mturk-code-samples
 aws-samples/multi-branch-cdk-pipelines
+aws-samples/sample-video-demo-generator-system
 aws-samples/sbs-iot-data-generator
 aws-solutions-library-samples/guidance-for-media2cloud-on-aws
 aws/aws-ops-wheel
@@ -207,6 +208,7 @@ awspring/spring-cloud-aws
 ayimdomnic/GoogleIO-Talk
 ayowilfred95/azure-qr-code-generator
 ayung8/CodeBoard
+ayushsingh-byte/autonomous-finops
 backblaze-b2-samples/backblaze-frameio
 backpaper0/spring-boot-sandbox
 ballerina-platform/module-ballerinax-asb
@@ -316,6 +318,7 @@ gustjdw/geus-server
 gvart/every-note-persister
 hammad93/hurricane-agent
 hamukazu/primenumber_bot
+hanbufei/isCdn
 hangxie/parquet-tools
 hashicorp/vault
 hashicorp/vault-plugin-auth-azure
@@ -332,6 +335,7 @@ infraboard/cmdb
 infracast/terraform-provider-aws-public
 ingenerator/action-gcs-uploader
 inkiebeard/beardos-toolbox
+iron-hope-shop/runetick-v1-services-portfolio
 ixs/tasmota-sml-parser
 j0taaa/TI2
 jairosannvi/jairo
@@ -358,6 +362,7 @@ keitakn/go-cognito-lambda
 kelseyhightower/gif-maker
 kengonakajima/snippets
 kentik/ktranslate
+khalednadam/totask-app
 kmturley/ffmpeg-cloud-functions
 knatarajan-lab/dqd-python
 knownasilya/ember-cli-deploy-gcloud-storage
@@ -567,6 +572,7 @@ yiliaomsft/python-deployment
 yonjukyu/Flugzeug
 youngtai/manai-service
 youscan/go-azuremutex
+yuyan075500/idsphere
 zerosumpain/SR-Main
 zhuzhaoyun/Molio
 zhyocean/MyBlog
