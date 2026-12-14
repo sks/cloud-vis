@@ -13,6 +13,7 @@ AliyunContainerService/ack-ram-tool
 Alonso-del-Arte/toy-examples
 Anning01/ComicTweets
 ArnavDogra/Cognitwin-
+Arunava-27/APIvideo
 Avradip08/spring-boot-aws
 Azure-Samples/AnomalyDetector
 Azure/ARO-RP
@@ -80,6 +81,7 @@ KiboSoftware/s3-azure-sync
 LXJ0000/go-chat
 LachlanWallbri/BellaBot
 LambdaTest/test-at-scale
+LegendaryPenguin/gke-pubsub-autoscaler
 Luke-Rogerson/examplesentences
 Lutzi92/JustRAG
 MARSfarmCorporation/Flaskapp
@@ -114,6 +116,7 @@ Riya-te/aws-evershop-cloud-deployment-intership-project
 RobertHochberg/NDBC
 S7AGE/user-service
 SAPikachu/amae-koromo-scripts
+SERC-Fd-Cloud-Fun/Python-Web-App-Blob-Storage
 SIDN/entrada2
 SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
@@ -277,6 +280,7 @@ duc30012001/viettel-test-upload
 eHanlin/common-web-component
 eclipse-lmos/arc
 eduardoevaristoam/midia-indoor-pi4
+edubossa/spring-cloud-gcp-guestbook
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 elastic/apm-aws-lambda
 elefeint/examples
@@ -326,6 +330,7 @@ hashicorp/vault-plugin-secrets-azure
 he1ght/NMT_Serving
 henriblancke/neural-chat
 hortonworks/cloud-haunter
+hudl/prometheus-msk-discovery
 hyphmongo/deepcurator
 i001962/eld_sipmath_rest_api
 iamlhs/zhiyu
@@ -409,6 +414,7 @@ mercari/datastore
 microsoft/kiota
 milvus-io/birdwatcher
 ministryofjustice/laa-ccms-caab
+ministryofjustice/opg-data-lpa-codes
 minorun365/langfuse-handson
 mitu217/gcf-ffmpeg-example
 mjazwiecki/azure-storage-queue-reader
@@ -451,6 +457,7 @@ p-singh-ms/oracle-db-examples
 pagopa/pn-downtime-logs
 pagopa/pn-ec
 pagopa/pn-ss
+pangrwa/sambot
 parse-community/parse-server-gcs-adapter
 patcito/nextjob
 patnaikshekhar/KEDA-GCP-PubSub-Sample
@@ -491,6 +498,7 @@ salrashid123/gcs_signedurl
 samatt/scraper-boilerplate
 samidare-co/Mobile-Shop-Admin
 samsends/cloud-build-badge
+sanikamal/ai-code-reviewer-deepseek
 sankalpjonn/elchapo
 sar99/SPS20-HobbyMatcher
 sararob/video-intelligence-demo
