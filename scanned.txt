@@ -103,6 +103,7 @@ Neibce/OnGi
 Nidzj/spring-petclinic-microservices-gcp
 Nurfaizo/ml-web-api-service
 Nuruzzamancse/freeupload
+OtobongEmmanuel/Panason-Learning-Institute
 OwlbanGroup/AI-POST-QUANTUM-AI-STOCKMARKET
 PSU-Cloud/vsp-benchmark
 PacktPublishing/Ionic-4---Build-iOS-Android-and-Web-Apps-with-Ionic-and-Angular
@@ -112,6 +113,7 @@ Prathamj07/PixInspect
 Qovery/pleco
 Quickqare/quickqare-backend
 Repo-Rani/learn-agentic-AI
+Rgveda/GolemQ
 Riya-te/aws-evershop-cloud-deployment-intership-project
 RobertHochberg/NDBC
 S7AGE/user-service
@@ -320,6 +322,7 @@ gulshanrana10/Audio-Profanity-Filter
 gustavoeguedes/sqs
 gustjdw/geus-server
 gvart/every-note-persister
+h-morozumi/gpt-java-examples
 hammad93/hurricane-agent
 hamukazu/primenumber_bot
 hanbufei/isCdn
@@ -358,6 +361,7 @@ jnan806/ddns-golang
 jordanbean-msft/keyvault-java
 josehui/BBowl-API-Portal
 jsreport/jsreport-azure-storage
+jszwec/s3fs
 just-chillin/ImageRunner
 kakao-tech-campus-2nd-step3/Team13_BE
 kavyanshops/meteorpath_skybreakers
@@ -411,6 +415,7 @@ melihcatal/vibench
 memezinga/memegeddon
 mennanov/limiters
 mercari/datastore
+mhausenblas/rbIAM
 microsoft/kiota
 milvus-io/birdwatcher
 ministryofjustice/laa-ccms-caab
@@ -439,6 +444,7 @@ nikolsky/meeting-cadmus
 noahgift/flask-ml-azure-serverless
 nraiden/clone-interpreter
 oleg-nenashev/workshop-aws-mocks-as-code
+open-c3/open-c3
 openhwfoundation/downloads.openhwgroup.org
 openshift/aws-account-operator
 openshift/installer-aro-wrapper
@@ -454,6 +460,7 @@ oracle/terraform-provider-oci
 oshyshko/uio
 outsideris/citizen
 p-singh-ms/oracle-db-examples
+pagopa/idpay-ranker
 pagopa/pn-downtime-logs
 pagopa/pn-ec
 pagopa/pn-ss
@@ -517,6 +524,7 @@ sidhusidharth7075/HealthCare
 simmoe/react-blog-template
 sivaprasadreddy/spring-cloud-aws-demo
 sizovs/mustread-data
+sjinnovation/CollabAI
 sony/appsync-client-go
 spand009/Synergy
 sriram-65/NodeNest
