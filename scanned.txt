@@ -16,7 +16,9 @@ ArnavDogra/Cognitwin-
 Arunava-27/APIvideo
 Avradip08/spring-boot-aws
 Azure-Samples/AnomalyDetector
+Azure/ARO-HCP
 Azure/ARO-RP
+Azure/adx-mon
 Azure/aztfexport
 Azure/azure-container-networking
 Azure/azure-storage-azcopy
@@ -28,6 +30,7 @@ Azure/kubernetes-kms
 Azure/secrets-store-csi-driver-provider-azure
 BEPb/Vulnerabilities
 BiglySoftware/BiglyBT
+BlackCaps24/core_java_project
 BuffMcBigHuge/ComfyClaw
 CATaiwan/s3_trigger_to_gcs
 CJackson117/Form-Plugin-NAC
@@ -38,6 +41,7 @@ CelioFsDev/gravity
 ChanHsing1972/o2o-coupon-usage-forecast
 ChristofferNissen/helmper
 CloudTechDevOps/lambda-
+CoolestProjectsBelgium/coolestproject-backend
 DEFRA/ffc-pay-report-generator
 DEFRA/ffc-pay-submission
 DP6/media-quality
@@ -93,6 +97,7 @@ Maptile1/Maptile
 MerryFairyTalesAD440/UX-UI
 MicroWebStacks/aws-sandbox
 MicrosoftTranslator/azure-phi3-gpt4-AzureTranslator-playground
+MirzaSufiyan/Team-Spark-fire-alert
 MisaelAguir/NicoGo
 MixinNetwork/ocean.one
 MovieAugur/RottenTomatoes
@@ -151,6 +156,7 @@ actions-marketplace-validations/chadxz_s3-delete-objects-action
 adhocteam/rds2conn
 adiom-data/dsync
 adobe/node-httptransfer
+advaitk13/DukeML
 agranig/rtpengine-google-speech2text
 ahmedivy/auctions
 ahmetb/zone-printer
@@ -449,6 +455,7 @@ nginx/nginx-asg-sync
 nhd79/Azure-Text-To-Speech-Python
 nikogura/diagnostic-bot
 nikolsky/meeting-cadmus
+niranjan-prathap-tj/node-js-app
 noahgift/flask-ml-azure-serverless
 nraiden/clone-interpreter
 oleg-nenashev/workshop-aws-mocks-as-code
@@ -592,6 +599,7 @@ yadudoc/cloud_kotta
 yagrxu/aws-solutions
 yangfuhai/jboot
 yankev07/yankev07.github.io
+yashLadha/Parsy
 yelluw/pgsql-aws-s3-backup
 yiliaomsft/python-deployment
 yonjukyu/Flugzeug
