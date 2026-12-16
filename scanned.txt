@@ -270,9 +270,11 @@ darrenyao/dingtalk-agent-sdk
 datasektionen/yoggi
 dawnvince/SkillAdqBench
 dcominottim/tdc-conn-2021-ritchie-spring-app
+demersonpolli/dio-projects
 deni12345/dae-services
 dev-supporter/snowstorm
 deviceinsight/kafkactl-plugins
+devlancer412/test-api
 devtbit/tg-scrapper
 dforwardfeed/memo_generator
 dgonzalez/person-muffin
@@ -406,6 +408,7 @@ making/kagami
 malexanderboyd/Festify
 malob/generate-podcast-rss-cloud-function
 maniish-jaiin/spring-cloud-messaging-sample
+marcrasi/webset
 marek5050/AWS_S3_File_Synchronizer
 mariadb-operator/mariadb-operator
 marklewis01/react-materialui-starter
@@ -595,6 +598,7 @@ yonjukyu/Flugzeug
 youngtai/manai-service
 youscan/go-azuremutex
 yuyan075500/idsphere
+zack17/klio-picture-labeler
 zerosumpain/SR-Main
 zhuzhaoyun/Molio
 zhyocean/MyBlog
