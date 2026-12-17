@@ -1,3 +1,11 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+aliyun/alibabacloud-kms-python-sdk
+aliyun/aliyun-datahub-sdk-python
+lpsAI/AITranslator-Backend
+mathiswelker/AI-chatbot
+pagopa/idpay-ranker
+rakyll/go-sql-driver-spanner
+sakintoye/search-sdk-java-clone
+sgarciac/fuego
