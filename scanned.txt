@@ -5,9 +5,13 @@ Gar1ton/Knowledge-Arch
 PRX/stream-recorder
 alibabacloud-go/eflo-20220530
 alibabacloud-go/servicecatalog-20210901
+aliyun/alibabacloud-bailian-demo
 aliyun/alibabacloud-kms-python-sdk
+aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 canfieldjuan/ATLAS
+fujiwara/lambroll
+knownasilya/ember-cli-deploy-gcloud-storage
 lhagemann/jenkins-oci-plugin
 lpsAI/AITranslator-Backend
 mathiswelker/AI-chatbot
@@ -15,5 +19,7 @@ mizanmahi/upload-file-s3-sdk-v3
 oracle/aidataplatform-sdk
 pagopa/idpay-ranker
 rakyll/go-sql-driver-spanner
+rlworkgroup/benchmarks
+rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
 sgarciac/fuego
