@@ -82,6 +82,7 @@ JECT-Study/PICK-O-Server
 JiHongKim98/aws-s3-lambda-image-resizer
 Jlightdevops/gooogle-cloud-java
 JuneSoftware/indus-gcloud-storage
+KateCatlin/conscious-leadership-chat-ai
 KiboSoftware/s3-azure-sync
 LXJ0000/go-chat
 LachlanWallbri/BellaBot
@@ -198,6 +199,7 @@ aliyun/pai-python-sdk
 aliyun/tablestore-examples
 aliyunmq/mq-http-samples
 allens/s3cab
+alokedesai/Aloah
 alvarowolfx/gcloud-ota-arduino-update
 ammbra/interactive-ai-holograms
 aosterloh/latte-detector
@@ -287,6 +289,7 @@ devlancer412/test-api
 devtbit/tg-scrapper
 dforwardfeed/memo_generator
 dgonzalez/person-muffin
+dipjyotimetia/HybridTestFramework
 divvun/lang-sme-ml-swe
 dn0/CloudStatusPage
 dromara/domain-admin
@@ -330,6 +333,7 @@ golang/playground
 google-marketing-solutions/dgpulse
 googleapis/go-gorm-spanner
 googleapis/go-sql-spanner
+googleworkspace/google-chat-samples
 gr4per/nmpi
 grafana/unused
 gulshanrana10/Audio-Profanity-Filter
@@ -483,6 +487,7 @@ oracle/terraform-provider-oci
 oshyshko/uio
 outsideris/citizen
 p-singh-ms/oracle-db-examples
+pagalguy/Copycat
 pagopa/idpay-ranker
 pagopa/pn-downtime-logs
 pagopa/pn-ec
@@ -536,12 +541,14 @@ sararob/video-intelligence-demo
 seanno/shutdownhook
 sebastian-meier/LoCobSS-text-profanity
 securisec/cliam
+segmentio/go-athena
 selefra/selefra-provider-aws
 seoulcity/KOPIS_yesshow
 sg55kg/coach_app
 shaq-bracu/NewProof
 sharatsawhney/tesseract
 sheikhoque/flink-examples
+shippeo/gcp-cloud-identity-debug
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
@@ -551,6 +558,7 @@ sizovs/mustread-data
 sjinnovation/CollabAI
 sony/appsync-client-go
 spand009/Synergy
+spezam/eventbridge-cli
 sriram-65/NodeNest
 stape-io/request-to-gcs-function
 steadytaha/HiringAgent
