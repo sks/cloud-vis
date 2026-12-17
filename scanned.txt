@@ -36,6 +36,7 @@ CATaiwan/s3_trigger_to_gcs
 CJackson117/Form-Plugin-NAC
 CMSgov/ab2d
 CSingh26/quiz-app
+CallParty/CallParty
 CarlosQuintana1/grieta-app
 CelioFsDev/gravity
 ChanHsing1972/o2o-coupon-usage-forecast
@@ -171,6 +172,7 @@ alexalbu001/greenops
 alexandersimoes/google-cloud-storage-node-boilerplate
 alexbakerdev/GCS-Reverse-Proxy
 alexolivier/flight2bq
+alibaba/havenask-federation
 alibabacloud-go/computenest-20210601
 alibabacloud-go/dcdn-20180115
 alibabacloud-go/dingtalk
@@ -191,6 +193,7 @@ aliyun/aliyun-openapi-java-sdk
 aliyun/aliyun-oss-java-sdk
 aliyun/data-agent-skill
 aliyun/dingtalk-sdk
+aliyun/gm-jsse
 aliyun/pai-python-sdk
 aliyun/tablestore-examples
 aliyunmq/mq-http-samples
@@ -366,6 +369,7 @@ jenesis/jenesis-repository
 jeremylorino/gcp-dataprep-bigquery-twitter-stream
 jessfraz/s3server
 jjconceptos/webapp1
+jjconceptos/weddingPage1
 jlaham/audio-2-text
 jlcoto/elections_lambda_api
 jnan806/ddns-golang
@@ -428,6 +432,7 @@ melihcatal/vibench
 memezinga/memegeddon
 mennanov/limiters
 mercari/datastore
+mesosphere/konvoy-image-builder
 mhausenblas/rbIAM
 microsoft/kiota
 milvus-io/birdwatcher
@@ -444,6 +449,7 @@ mootoday/ghost-v3-google-cloud-storage
 mozamimy/s3-multicloud-backup
 mtougeron/k8s-pvc-tagger
 musmanalibaloch/express-form-data
+nacos-group/nacos-sdk-python
 naga-nandyala/azure-cli-pkg-1
 nanovms/ops
 nastadavisranch/hsm-leander
@@ -462,8 +468,10 @@ oleg-nenashev/workshop-aws-mocks-as-code
 open-c3/open-c3
 openhwfoundation/downloads.openhwgroup.org
 openshift/aws-account-operator
+openshift/cloud-credential-operator
 openshift/installer-aro-wrapper
 openshift/openshift-azure
+openvort/openvort
 oracle-samples/modern-app-dev
 oracle-samples/oracle-db-examples
 oracle/aidataplatform-sdk
