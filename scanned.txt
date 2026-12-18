@@ -3,6 +3,7 @@
 0fatal/laf-oss-upload
 Gar1ton/Knowledge-Arch
 PRX/stream-recorder
+PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 alibabacloud-go/eflo-20220530
 alibabacloud-go/servicecatalog-20210901
 aliyun/alibabacloud-bailian-demo
@@ -10,7 +11,11 @@ aliyun/alibabacloud-kms-python-sdk
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 canfieldjuan/ATLAS
+coachsu-azure/azure-translator
+dala00/cloud-storage-proxy
 fujiwara/lambroll
+gcpug/hake
+jessfraz/s3server
 knownasilya/ember-cli-deploy-gcloud-storage
 lhagemann/jenkins-oci-plugin
 lpsAI/AITranslator-Backend
@@ -22,4 +27,7 @@ rakyll/go-sql-driver-spanner
 rlworkgroup/benchmarks
 rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
+salimcodes/sentimentsanalysedbySalim
 sgarciac/fuego
+shubhamns/nodejs-with-firebase-storage
+uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
