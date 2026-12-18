@@ -1,10 +1,13 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+DEFRA/ffc-pay-submission
 Farhad-Davaripour/multi-modal-rag-backend
 Gar1ton/Knowledge-Arch
+GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatformTraining/cpb201-dataflow
 HLoc26/PROJECT_IT_1
+Health-Education-England/tis-trainee-sync
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
@@ -14,10 +17,12 @@ alibabacloud-go/eflo-20220530
 alibabacloud-go/servicecatalog-20210901
 aliyun/alibabacloud-bailian-demo
 aliyun/alibabacloud-kms-python-sdk
+aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 canfieldjuan/ATLAS
 chrisissin/nana
+cloudspannerecosystem/spool
 coachsu-azure/azure-translator
 dala00/cloud-storage-proxy
 deepin-community/golang-github-azure-azure-sdk-for-go
@@ -27,6 +32,7 @@ gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 gr4per/nmpi
 jessfraz/s3server
+jsreport/jsreport-azure-storage
 knownasilya/ember-cli-deploy-gcloud-storage
 lhagemann/jenkins-oci-plugin
 libaibaia/cloudSec
@@ -35,6 +41,7 @@ mathiswelker/AI-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 oracle/aidataplatform-sdk
 pagopa/idpay-ranker
+pagopa/pn-ec
 parallel75/AI_Truck
 rakyll/go-sql-driver-spanner
 rlworkgroup/benchmarks
