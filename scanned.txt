@@ -1,9 +1,12 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+Farhad-Davaripour/multi-modal-rag-backend
 Gar1ton/Knowledge-Arch
 PRX/stream-recorder
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
+alibabacloud-go/cdt-20210813
+alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
 alibabacloud-go/servicecatalog-20210901
 aliyun/alibabacloud-bailian-demo
@@ -11,13 +14,16 @@ aliyun/alibabacloud-kms-python-sdk
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 canfieldjuan/ATLAS
+chrisissin/nana
 coachsu-azure/azure-translator
 dala00/cloud-storage-proxy
 fujiwara/lambroll
+gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 jessfraz/s3server
 knownasilya/ember-cli-deploy-gcloud-storage
 lhagemann/jenkins-oci-plugin
+libaibaia/cloudSec
 lpsAI/AITranslator-Backend
 mathiswelker/AI-chatbot
 mizanmahi/upload-file-s3-sdk-v3
@@ -30,4 +36,6 @@ sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sgarciac/fuego
 shubhamns/nodejs-with-firebase-storage
+stxapps/brace-server-worker
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
+xnx3/xnx3
