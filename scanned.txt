@@ -1,6 +1,7 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+Alonso-del-Arte/toy-examples
 DEFRA/ffc-pay-submission
 Farhad-Davaripour/multi-modal-rag-backend
 Gar1ton/Knowledge-Arch
@@ -8,9 +9,12 @@ GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatformTraining/cpb201-dataflow
 HLoc26/PROJECT_IT_1
 Health-Education-England/tis-trainee-sync
+MakonDev/HQBot
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
+SJSU272LabS17/Project-Team-22
+YasiruRandika/Form-Analyzer
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
@@ -40,16 +44,20 @@ lpsAI/AITranslator-Backend
 mathiswelker/AI-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 oracle/aidataplatform-sdk
+oracle/oci-go-sdk
+oracle/terraform-provider-oci
 pagopa/idpay-ranker
 pagopa/pn-ec
 parallel75/AI_Truck
 rakyll/go-sql-driver-spanner
+ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rlworkgroup/benchmarks
 rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sgarciac/fuego
 shubhamns/nodejs-with-firebase-storage
+snarfed/oauth-dropins
 stxapps/brace-server-worker
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 xnx3/xnx3
