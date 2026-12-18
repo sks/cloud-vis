@@ -3,7 +3,10 @@
 0fatal/laf-oss-upload
 Farhad-Davaripour/multi-modal-rag-backend
 Gar1ton/Knowledge-Arch
+GoogleCloudPlatformTraining/cpb201-dataflow
+HLoc26/PROJECT_IT_1
 PRX/stream-recorder
+PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
@@ -17,9 +20,12 @@ canfieldjuan/ATLAS
 chrisissin/nana
 coachsu-azure/azure-translator
 dala00/cloud-storage-proxy
+deepin-community/golang-github-azure-azure-sdk-for-go
+dn0/CloudStatusPage
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
+gr4per/nmpi
 jessfraz/s3server
 knownasilya/ember-cli-deploy-gcloud-storage
 lhagemann/jenkins-oci-plugin
@@ -29,6 +35,7 @@ mathiswelker/AI-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 oracle/aidataplatform-sdk
 pagopa/idpay-ranker
+parallel75/AI_Truck
 rakyll/go-sql-driver-spanner
 rlworkgroup/benchmarks
 rpetrich/patrolaroid
@@ -39,3 +46,4 @@ shubhamns/nodejs-with-firebase-storage
 stxapps/brace-server-worker
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 xnx3/xnx3
+zhuzhaoyun/Molio
