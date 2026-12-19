@@ -20,7 +20,9 @@ PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 SJSU272LabS17/Project-Team-22
+Sathyasri1/oci-java-sdk
 SmartGiftEngineering/ssm-output-to-s3
+ThreatResponse/serverless-observatory
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 alibabacloud-go/cdt-20210813
@@ -46,7 +48,9 @@ dala00/cloud-storage-proxy
 deepin-community/golang-github-azure-azure-sdk-for-go
 deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
+devtbit/tg-scrapper
 dn0/CloudStatusPage
+eduardoevaristoam/midia-indoor-pi4
 ffxsam/virtual-s3-filesystem
 fly-apps/node-dictaphone
 fujiwara/lambroll
@@ -66,10 +70,12 @@ lokesh/pinback
 lpsAI/AITranslator-Backend
 madani301/PPE-Detection-AWS-Rekognition
 mathiswelker/AI-chatbot
+meblabs/fullstack-test
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
 mountain-creative/flask-application-map
+openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
 oracle/oci-go-sdk
@@ -90,6 +96,7 @@ salimcodes/sentimentsanalysedbySalim
 sar99/SPS20-HobbyMatcher
 securisec/cliam
 sgarciac/fuego
+shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 snarfed/oauth-dropins
 speleo-dev/eSpeleoSociety
@@ -100,5 +107,6 @@ tanlin2013/mbl
 techdev-solutions/play-bookstore
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 vedgaidhani/azure-ai-103-labs
+xitongsys/parquet-go-source
 xnx3/xnx3
 zhuzhaoyun/Molio
