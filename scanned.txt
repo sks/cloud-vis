@@ -15,10 +15,12 @@ JGAntunes/cnv-renderfarm
 MakonDev/HQBot
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
+PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 SJSU272LabS17/Project-Team-22
 SmartGiftEngineering/ssm-output-to-s3
 YasiruRandika/Form-Analyzer
+Yehor-Kovalenko/EmergencyProject
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
@@ -26,10 +28,12 @@ alibabacloud-go/servicecatalog-20210901
 aliyun/alibabacloud-bailian-demo
 aliyun/alibabacloud-kms-python-sdk
 aliyun/alibabacloud-python-sdk-v2
+aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
 canfieldjuan/ATLAS
+charendt/azure-ai-evaluation-kickstarter
 chrisissin/nana
 cloudspannerecosystem/spool
 coachsu-azure/azure-translator
@@ -49,6 +53,7 @@ gsi-cyberjapan/tum
 jessfraz/s3server
 jkbcz/work-telegram-bot
 jsreport/jsreport-azure-storage
+junlianglu/twitter
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
 lhagemann/jenkins-oci-plugin
@@ -69,6 +74,7 @@ pagopa/idpay-ranker
 pagopa/pn-ec
 paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
+pieterprovoost/s3ls
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rishabkumar7/gemini-langchain-rag
@@ -82,7 +88,9 @@ shubhamns/nodejs-with-firebase-storage
 snarfed/oauth-dropins
 speleo-dev/eSpeleoSociety
 stxapps/brace-server-worker
+suanju/easy-video-net
 syndbg/webpack-google-cloud-storage-plugin
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
+vedgaidhani/azure-ai-103-labs
 xnx3/xnx3
 zhuzhaoyun/Molio
