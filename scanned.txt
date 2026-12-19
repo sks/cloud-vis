@@ -2,6 +2,7 @@
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
 Alonso-del-Arte/toy-examples
+Anupam912/Video_Transcoding_on_Cloud
 DEFRA/ffc-pay-submission
 DavidIstrati/DynamoDBHelpers
 Farhad-Davaripour/multi-modal-rag-backend
@@ -12,6 +13,7 @@ GoogleCloudPlatformTraining/cpb201-dataflow
 HLoc26/PROJECT_IT_1
 Health-Education-England/tis-trainee-sync
 JGAntunes/cnv-renderfarm
+LambdaTest/test-at-scale
 MakonDev/HQBot
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
@@ -32,10 +34,12 @@ aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
+berlioz-the/samples
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
 chrisissin/nana
 cloudspannerecosystem/spool
+cmusv-sc/ArchF2013-Project3-FT
 coachsu-azure/azure-translator
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
@@ -65,6 +69,7 @@ mathiswelker/AI-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
+mountain-creative/flask-application-map
 oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
 oracle/oci-go-sdk
@@ -83,6 +88,7 @@ rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sar99/SPS20-HobbyMatcher
+securisec/cliam
 sgarciac/fuego
 shubhamns/nodejs-with-firebase-storage
 snarfed/oauth-dropins
@@ -90,6 +96,8 @@ speleo-dev/eSpeleoSociety
 stxapps/brace-server-worker
 suanju/easy-video-net
 syndbg/webpack-google-cloud-storage-plugin
+tanlin2013/mbl
+techdev-solutions/play-bookstore
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 vedgaidhani/azure-ai-103-labs
 xnx3/xnx3
