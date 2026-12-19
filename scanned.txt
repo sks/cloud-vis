@@ -3,6 +3,7 @@
 0fatal/laf-oss-upload
 Alonso-del-Arte/toy-examples
 DEFRA/ffc-pay-submission
+DavidIstrati/DynamoDBHelpers
 Farhad-Davaripour/multi-modal-rag-backend
 FelicienC/binancebot
 Gar1ton/Knowledge-Arch
@@ -27,6 +28,7 @@ aliyun/alibabacloud-kms-python-sdk
 aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
+anand40090/hpa-vpa-ca
 canfieldjuan/ATLAS
 chrisissin/nana
 cloudspannerecosystem/spool
@@ -35,7 +37,9 @@ daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
 deepin-community/golang-github-azure-azure-sdk-for-go
 deni12345/dae-services
+devasthali-os/eventstream-skipper-ii.java
 dn0/CloudStatusPage
+ffxsam/virtual-s3-filesystem
 fly-apps/node-dictaphone
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
@@ -49,7 +53,9 @@ knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
 lhagemann/jenkins-oci-plugin
 libaibaia/cloudSec
+lokesh/pinback
 lpsAI/AITranslator-Backend
+madani301/PPE-Detection-AWS-Rekognition
 mathiswelker/AI-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
@@ -61,6 +67,7 @@ oracle/oci-java-sdk
 oracle/terraform-provider-oci
 pagopa/idpay-ranker
 pagopa/pn-ec
+paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
@@ -69,6 +76,7 @@ rlworkgroup/benchmarks
 rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
+sar99/SPS20-HobbyMatcher
 sgarciac/fuego
 shubhamns/nodejs-with-firebase-storage
 snarfed/oauth-dropins
