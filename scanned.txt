@@ -26,10 +26,12 @@ SmartGiftEngineering/ssm-output-to-s3
 ThreatResponse/serverless-observatory
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
+acidlemon/mirage-ecs
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
 alibabacloud-go/servicecatalog-20210901
+alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-bailian-demo
 aliyun/alibabacloud-kms-python-sdk
 aliyun/alibabacloud-python-sdk-v2
@@ -38,6 +40,7 @@ aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
 awspring/spring-cloud-aws
+ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
@@ -45,6 +48,7 @@ chrisissin/nana
 cloudspannerecosystem/spool
 cmusv-sc/ArchF2013-Project3-FT
 coachsu-azure/azure-translator
+codenoid/temporar
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
 deepin-community/golang-github-azure-azure-sdk-for-go
@@ -52,6 +56,7 @@ deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
 devtbit/tg-scrapper
 dn0/CloudStatusPage
+dstrockis/did-enterprise-agent
 eduardoevaristoam/midia-indoor-pi4
 ffxsam/virtual-s3-filesystem
 filip-fabijanec/DanceArena
@@ -68,6 +73,7 @@ jsreport/jsreport-azure-storage
 junlianglu/twitter
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
+lbolanos/ast-gspeech
 lhagemann/jenkins-oci-plugin
 libaibaia/cloudSec
 lokesh/pinback
@@ -75,6 +81,7 @@ lpsAI/AITranslator-Backend
 madani301/PPE-Detection-AWS-Rekognition
 mathiswelker/AI-chatbot
 meblabs/fullstack-test
+melihcatal/vibench
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
@@ -92,6 +99,7 @@ paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
 pavankjadda/springboot-aws-s3
 pieterprovoost/s3ls
+polleyg/gcp-dataflow-copy-bigquery
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rishabkumar7/gemini-langchain-rag
