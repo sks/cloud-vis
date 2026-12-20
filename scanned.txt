@@ -3,12 +3,14 @@
 0fatal/laf-oss-upload
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
+AzureDoom/AzureCortex
 CIRCLECI-GWP/db-back-up-schedule
 DEFRA/ffc-pay-submission
 DavidIstrati/DynamoDBHelpers
 Farhad-Davaripour/multi-modal-rag-backend
 FelicienC/binancebot
 Gar1ton/Knowledge-Arch
+Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatformTraining/cpb201-dataflow
 HLoc26/PROJECT_IT_1
@@ -25,6 +27,7 @@ SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
 SmartGiftEngineering/ssm-output-to-s3
 ThreatResponse/serverless-observatory
+Vardhan0257/security-policy-attack-path-analysis
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
@@ -43,6 +46,7 @@ aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
 apache/netbeans
+aws/zone-aware-controllers-for-k8s
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
@@ -51,10 +55,12 @@ charendt/azure-ai-evaluation-kickstarter
 chrisissin/nana
 cloudspannerecosystem/spool
 cmusv-sc/ArchF2013-Project3-FT
+coachc-repos/AIwithRoz
 coachsu-azure/azure-translator
 codenoid/temporar
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
+danmia/pcapdaemon
 deepin-community/golang-github-azure-azure-sdk-for-go
 deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
@@ -62,6 +68,7 @@ devtbit/tg-scrapper
 dn0/CloudStatusPage
 dstrockis/did-enterprise-agent
 eduardoevaristoam/midia-indoor-pi4
+ep-infosec/56_npm_electron
 ffxsam/virtual-s3-filesystem
 filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
@@ -89,6 +96,7 @@ marufbelete/rxmdsite
 mathiswelker/AI-chatbot
 meblabs/fullstack-test
 melihcatal/vibench
+microsoft/semantic-kernel-java
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
