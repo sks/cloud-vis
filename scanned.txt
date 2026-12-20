@@ -26,6 +26,7 @@ SmartGiftEngineering/ssm-output-to-s3
 ThreatResponse/serverless-observatory
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
+YouChenJun/CheckCdn
 acidlemon/mirage-ecs
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
@@ -39,6 +40,7 @@ aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
+apache/netbeans
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
@@ -73,12 +75,14 @@ jsreport/jsreport-azure-storage
 junlianglu/twitter
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
+lalascenepacks/lala-scene-packs
 lbolanos/ast-gspeech
 lhagemann/jenkins-oci-plugin
 libaibaia/cloudSec
 lokesh/pinback
 lpsAI/AITranslator-Backend
 madani301/PPE-Detection-AWS-Rekognition
+marufbelete/rxmdsite
 mathiswelker/AI-chatbot
 meblabs/fullstack-test
 melihcatal/vibench
@@ -102,6 +106,7 @@ pieterprovoost/s3ls
 polleyg/gcp-dataflow-copy-bigquery
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
+reddragonnm/shipathon
 rishabkumar7/gemini-langchain-rag
 rlworkgroup/benchmarks
 rpetrich/patrolaroid
@@ -114,6 +119,7 @@ shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 snarfed/oauth-dropins
 speleo-dev/eSpeleoSociety
+ssumin6/Korean-TTS-Server
 stxapps/brace-server-worker
 suanju/easy-video-net
 syndbg/webpack-google-cloud-storage-plugin
@@ -121,6 +127,7 @@ tanlin2013/mbl
 techdev-solutions/play-bookstore
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 vedgaidhani/azure-ai-103-labs
+wgpsec/cloudsword
 xitongsys/parquet-go-source
 xnx3/xnx3
 zhuzhaoyun/Molio
