@@ -3,6 +3,7 @@
 0fatal/laf-oss-upload
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
+CIRCLECI-GWP/db-back-up-schedule
 DEFRA/ffc-pay-submission
 DavidIstrati/DynamoDBHelpers
 Farhad-Davaripour/multi-modal-rag-backend
@@ -28,6 +29,7 @@ YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
 acidlemon/mirage-ecs
+aj-arson/azure_search_rag
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
@@ -71,6 +73,7 @@ gsi-cyberjapan/tum
 hnm7877/Emaquis-Global
 jessfraz/s3server
 jkbcz/work-telegram-bot
+joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
 junlianglu/twitter
 knownasilya/ember-cli-deploy-gcloud-storage
@@ -125,6 +128,7 @@ suanju/easy-video-net
 syndbg/webpack-google-cloud-storage-plugin
 tanlin2013/mbl
 techdev-solutions/play-bookstore
+thenielthevis/GATED
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 vedgaidhani/azure-ai-103-labs
 wgpsec/cloudsword
