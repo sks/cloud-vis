@@ -19,6 +19,7 @@ PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
+PumpkinSeed/heimdall-vendor
 SJSU272LabS17/Project-Team-22
 Sathyasri1/oci-java-sdk
 SmartGiftEngineering/ssm-output-to-s3
@@ -36,6 +37,7 @@ aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
+awspring/spring-cloud-aws
 berlioz-the/samples
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
@@ -52,12 +54,14 @@ devtbit/tg-scrapper
 dn0/CloudStatusPage
 eduardoevaristoam/midia-indoor-pi4
 ffxsam/virtual-s3-filesystem
+filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 gr4per/nmpi
 gsi-cyberjapan/tum
+hnm7877/Emaquis-Global
 jessfraz/s3server
 jkbcz/work-telegram-bot
 jsreport/jsreport-azure-storage
@@ -80,11 +84,13 @@ oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
 oracle/oci-go-sdk
 oracle/oci-java-sdk
+oracle/oci-service-operator
 oracle/terraform-provider-oci
 pagopa/idpay-ranker
 pagopa/pn-ec
 paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
+pavankjadda/springboot-aws-s3
 pieterprovoost/s3ls
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
