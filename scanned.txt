@@ -1,6 +1,7 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+78/tenbox
 AbiramiSukumaran/adk-renovation-agent
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
@@ -9,6 +10,7 @@ AzureDoom/AzureCortex
 CIRCLECI-GWP/db-back-up-schedule
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
+DamyanBG/real-estate-nodejs-be
 DavidIstrati/DynamoDBHelpers
 Farhad-Davaripour/multi-modal-rag-backend
 FelicienC/binancebot
@@ -22,6 +24,7 @@ Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
 JGAntunes/cnv-renderfarm
 LambdaTest/test-at-scale
+LouAnneSVTR/Social_Art_Network
 MakonDev/HQBot
 NBISweden/bp-dod-sda-gateway
 PRX/stream-recorder
@@ -38,6 +41,7 @@ YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
 acidlemon/mirage-ecs
+aigc-apps/PAI-RAG
 aj-arson/azure_search_rag
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
@@ -88,7 +92,9 @@ gcpug/hake
 gr4per/nmpi
 gsi-cyberjapan/tum
 hamukazu/primenumber_bot
+helix-collective/spanner-dml-mutations-examples
 hnm7877/Emaquis-Global
+insightlabs38-pixel/zeros3
 jenkinsci/azure-cli-plugin
 jessfraz/s3server
 jkbcz/work-telegram-bot
@@ -153,10 +159,12 @@ syndbg/webpack-google-cloud-storage-plugin
 szanata/lambda-toolkit
 tanlin2013/mbl
 techdev-solutions/play-bookstore
+the-hideout/tarkov-data-manager
 thenielthevis/GATED
 tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
+umavanth21/terraform-aws-ec2-instance
 vedgaidhani/azure-ai-103-labs
 wgpsec/cloudsword
 xiangshen-dk/monte-carlo-pi
