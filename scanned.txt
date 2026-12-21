@@ -6,6 +6,7 @@ Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
 AzureDoom/AzureCortex
 CIRCLECI-GWP/db-back-up-schedule
+ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
 DavidIstrati/DynamoDBHelpers
 Farhad-Davaripour/multi-modal-rag-backend
@@ -14,6 +15,7 @@ Gar1ton/Knowledge-Arch
 Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatformTraining/cpb201-dataflow
+HID-Web/hid-web-be
 HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
@@ -56,6 +58,7 @@ berlioz-the/samples
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
 chrisissin/nana
+cloud-barista/mc-data-manager
 cloudspannerecosystem/spool
 cmusv-sc/ArchF2013-Project3-FT
 coachc-repos/AIwithRoz
@@ -136,18 +139,23 @@ sgarciac/fuego
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
+sjinnovation/CollabAI
 snarfed/oauth-dropins
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
 stxapps/brace-server-worker
 suanju/easy-video-net
 syndbg/webpack-google-cloud-storage-plugin
+szanata/lambda-toolkit
 tanlin2013/mbl
 techdev-solutions/play-bookstore
 thenielthevis/GATED
+tomazfernandes/sqs-load-test
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 vedgaidhani/azure-ai-103-labs
 wgpsec/cloudsword
 xitongsys/parquet-go-source
+xlang-ai/CUA-Gym
 xnx3/xnx3
+xops-infra/go-dingtalk-sdk-wrapper
 zhuzhaoyun/Molio
