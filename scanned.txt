@@ -3,6 +3,7 @@
 0fatal/laf-oss-upload
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
+Arunava-27/APIvideo
 AzureDoom/AzureCortex
 CIRCLECI-GWP/db-back-up-schedule
 DEFRA/ffc-pay-submission
@@ -14,10 +15,12 @@ Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatformTraining/cpb201-dataflow
 HLoc26/PROJECT_IT_1
+Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
 JGAntunes/cnv-renderfarm
 LambdaTest/test-at-scale
 MakonDev/HQBot
+NBISweden/bp-dod-sda-gateway
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
@@ -70,6 +73,7 @@ dstrockis/did-enterprise-agent
 eduardoevaristoam/midia-indoor-pi4
 ep-infosec/56_npm_electron
 ffxsam/virtual-s3-filesystem
+figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
 fujiwara/lambroll
@@ -77,12 +81,15 @@ gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 gr4per/nmpi
 gsi-cyberjapan/tum
+hamukazu/primenumber_bot
 hnm7877/Emaquis-Global
+jenkinsci/azure-cli-plugin
 jessfraz/s3server
 jkbcz/work-telegram-bot
 joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
 junlianglu/twitter
+knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
 lalascenepacks/lala-scene-packs
@@ -128,6 +135,7 @@ securisec/cliam
 sgarciac/fuego
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
+sidhusidharth7075/HealthCare
 snarfed/oauth-dropins
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
