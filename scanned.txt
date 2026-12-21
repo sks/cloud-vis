@@ -1,6 +1,7 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+AbiramiSukumaran/adk-renovation-agent
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
@@ -57,6 +58,7 @@ ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
+chrisbenincasa/berglas-node
 chrisissin/nana
 cloud-barista/mc-data-manager
 cloudspannerecosystem/spool
@@ -73,6 +75,7 @@ devasthali-os/eventstream-skipper-ii.java
 devtbit/tg-scrapper
 dn0/CloudStatusPage
 dstrockis/did-enterprise-agent
+ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
 ep-infosec/56_npm_electron
 ffxsam/virtual-s3-filesystem
@@ -111,6 +114,7 @@ mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
 mountain-creative/flask-application-map
+nareddyt/QuizLingo-Server
 openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
@@ -150,10 +154,12 @@ szanata/lambda-toolkit
 tanlin2013/mbl
 techdev-solutions/play-bookstore
 thenielthevis/GATED
+tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 vedgaidhani/azure-ai-103-labs
 wgpsec/cloudsword
+xiangshen-dk/monte-carlo-pi
 xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
