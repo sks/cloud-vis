@@ -12,6 +12,8 @@ ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
 DamyanBG/real-estate-nodejs-be
 DavidIstrati/DynamoDBHelpers
+DecSander/big-sister
+Dloong/webpack-Azure-Blob
 Farhad-Davaripour/multi-modal-rag-backend
 FelicienC/binancebot
 Gar1ton/Knowledge-Arch
@@ -33,6 +35,7 @@ PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 PumpkinSeed/heimdall-vendor
 SJSU272LabS17/Project-Team-22
+SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 SmartGiftEngineering/ssm-output-to-s3
 ThreatResponse/serverless-observatory
@@ -56,6 +59,7 @@ aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
 apache/netbeans
+austinapatel/IOT-Parking-Detection
 aws/zone-aware-controllers-for-k8s
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
@@ -93,6 +97,7 @@ gr4per/nmpi
 gsi-cyberjapan/tum
 hamukazu/primenumber_bot
 helix-collective/spanner-dml-mutations-examples
+hhhminme/kpu_sandol_team
 hnm7877/Emaquis-Global
 insightlabs38-pixel/zeros3
 jenkinsci/azure-cli-plugin
@@ -100,6 +105,7 @@ jessfraz/s3server
 jkbcz/work-telegram-bot
 joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
+jszwec/s3fs
 junlianglu/twitter
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
@@ -112,6 +118,7 @@ lokesh/pinback
 lpsAI/AITranslator-Backend
 madani301/PPE-Detection-AWS-Rekognition
 marufbelete/rxmdsite
+massdriver-cloud/bloby
 mathiswelker/AI-chatbot
 meblabs/fullstack-test
 melihcatal/vibench
@@ -166,6 +173,7 @@ tomazfernandes/sqs-load-test
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 umavanth21/terraform-aws-ec2-instance
 vedgaidhani/azure-ai-103-labs
+victoriadrake/simple-subscribe
 wgpsec/cloudsword
 xiangshen-dk/monte-carlo-pi
 xitongsys/parquet-go-source
