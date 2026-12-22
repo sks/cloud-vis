@@ -7,6 +7,7 @@ Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
 AzureDoom/AzureCortex
+BhaktiDesaiB/serverless_forked
 CIRCLECI-GWP/db-back-up-schedule
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
@@ -60,6 +61,7 @@ aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
 apache/netbeans
 austinapatel/IOT-Parking-Detection
+aws-samples/multiple-account-cdk-cicd-pipeline
 aws/zone-aware-controllers-for-k8s
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
@@ -82,6 +84,7 @@ deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
 devtbit/tg-scrapper
 dn0/CloudStatusPage
+drone-plugins/drone-s3-sync
 dstrockis/did-enterprise-agent
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
@@ -107,6 +110,7 @@ joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
 jszwec/s3fs
 junlianglu/twitter
+justwatchcom/sql_exporter
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
@@ -162,6 +166,7 @@ speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
 stxapps/brace-server-worker
 suanju/easy-video-net
+sxvcode/healthguard-ai-assistant
 syndbg/webpack-google-cloud-storage-plugin
 szanata/lambda-toolkit
 tanlin2013/mbl
@@ -181,3 +186,4 @@ xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
 zhuzhaoyun/Molio
+zphelps/eta-ruby
