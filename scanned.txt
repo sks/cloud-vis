@@ -29,6 +29,7 @@ JGAntunes/cnv-renderfarm
 LambdaTest/test-at-scale
 LouAnneSVTR/Social_Art_Network
 MakonDev/HQBot
+Mickyxing/aliyundns
 NBISweden/bp-dod-sda-gateway
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
@@ -76,6 +77,7 @@ cloudspannerecosystem/spool
 cmusv-sc/ArchF2013-Project3-FT
 coachc-repos/AIwithRoz
 coachsu-azure/azure-translator
+code-butter/blog
 codenoid/temporar
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
@@ -85,6 +87,7 @@ deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
 devtbit/tg-scrapper
 dn0/CloudStatusPage
+dromara/domain-admin
 drone-plugins/drone-s3-sync
 dstrockis/did-enterprise-agent
 ed-donner/alex
@@ -101,6 +104,7 @@ google-marketing-solutions/dgpulse
 gr4per/nmpi
 gsi-cyberjapan/tum
 hamukazu/primenumber_bot
+hangxie/parquet-tools
 helix-collective/spanner-dml-mutations-examples
 hhhminme/kpu_sandol_team
 hnm7877/Emaquis-Global
@@ -134,6 +138,7 @@ mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
 mountain-creative/flask-application-map
+nabilkhan-01/CloudVault
 nareddyt/QuizLingo-Server
 openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
@@ -170,6 +175,7 @@ snarfed/oauth-dropins
 someone1/gcp-jwt-go
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
+stackshy/cloudemu
 stxapps/brace-server-worker
 suanju/easy-video-net
 sxvcode/healthguard-ai-assistant
