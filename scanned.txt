@@ -34,6 +34,7 @@ PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
+ProjPossibility/MapEnlarge
 PumpkinSeed/heimdall-vendor
 SJSU272LabS17/Project-Team-22
 SamShoberWork/SamShober-New-JVL-GitHubAction
@@ -96,12 +97,14 @@ fly-apps/node-dictaphone
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
+google-marketing-solutions/dgpulse
 gr4per/nmpi
 gsi-cyberjapan/tum
 hamukazu/primenumber_bot
 helix-collective/spanner-dml-mutations-examples
 hhhminme/kpu_sandol_team
 hnm7877/Emaquis-Global
+hyphmongo/deepcurator
 insightlabs38-pixel/zeros3
 jenkinsci/azure-cli-plugin
 jessfraz/s3server
@@ -149,6 +152,7 @@ polleyg/gcp-dataflow-copy-bigquery
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 reddragonnm/shipathon
+remko/cloudrun-slog
 rishabkumar7/gemini-langchain-rag
 rlworkgroup/benchmarks
 rpetrich/patrolaroid
@@ -160,8 +164,10 @@ sgarciac/fuego
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
+sizovs/mustread-data
 sjinnovation/CollabAI
 snarfed/oauth-dropins
+someone1/gcp-jwt-go
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
 stxapps/brace-server-worker
@@ -169,7 +175,9 @@ suanju/easy-video-net
 sxvcode/healthguard-ai-assistant
 syndbg/webpack-google-cloud-storage-plugin
 szanata/lambda-toolkit
+tadash10/aws_s3_bucket_security_checker.py
 tanlin2013/mbl
+tc/java-aws-mturk
 techdev-solutions/play-bookstore
 the-hideout/tarkov-data-manager
 thenielthevis/GATED
