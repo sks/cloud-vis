@@ -25,6 +25,7 @@ HID-Web/hid-web-be
 HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
+InnovacionApplusCaribe/cloudhub
 JGAntunes/cnv-renderfarm
 KnowArIoT/sensordata-reader
 LambdaTest/test-at-scale
@@ -67,6 +68,7 @@ astronomer/astro-cli
 austinapatel/IOT-Parking-Detection
 aws-samples/multiple-account-cdk-cicd-pipeline
 aws/zone-aware-controllers-for-k8s
+awslabs/amazon-s3-tar-tool
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
@@ -74,6 +76,7 @@ canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
 chrisbenincasa/berglas-node
 chrisissin/nana
+cis-famu/mid-term-project-Kalen1Shaw
 cloud-barista/mc-data-manager
 cloudspannerecosystem/spool
 cmusv-sc/ArchF2013-Project3-FT
@@ -103,6 +106,7 @@ fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 genevieve/leftovers
+gmr/env-aws-params
 google-marketing-solutions/dgpulse
 gr4per/nmpi
 gsi-cyberjapan/tum
@@ -143,6 +147,7 @@ molly/follow-the-crypto-backend
 mountain-creative/flask-application-map
 nabilkhan-01/CloudVault
 nareddyt/QuizLingo-Server
+nbharathfeb/gcp-apigateway
 openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
@@ -168,6 +173,7 @@ rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sar99/SPS20-HobbyMatcher
+satoryu/ExclusiveFunction
 securisec/cliam
 sgarciac/fuego
 shshank9/oci-java-sdk
