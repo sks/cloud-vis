@@ -80,6 +80,7 @@ chrisissin/nana
 cis-famu/mid-term-project-Kalen1Shaw
 cloud-barista/mc-data-manager
 cloudspannerecosystem/spool
+cmendible/go.samples
 cmusv-sc/ArchF2013-Project3-FT
 coachc-repos/AIwithRoz
 coachsu-azure/azure-translator
@@ -99,6 +100,7 @@ drone-plugins/drone-s3-sync
 dstrockis/did-enterprise-agent
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
+elucidate-ai/snuffle-scraper-enrichment-server
 ep-infosec/56_npm_electron
 ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
@@ -130,6 +132,7 @@ justwatchcom/sql_exporter
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
+kunaldeshpande2004/CV-Project
 lalascenepacks/lala-scene-packs
 lbolanos/ast-gspeech
 lhagemann/jenkins-oci-plugin
@@ -137,9 +140,12 @@ libaibaia/cloudSec
 lokesh/pinback
 lpsAI/AITranslator-Backend
 madani301/PPE-Detection-AWS-Rekognition
+magodo/aztft
 marufbelete/rxmdsite
+masmoudi-mehdi/crawler-validator
 massdriver-cloud/bloby
 mathiswelker/AI-chatbot
+mcksn/ibeere-api
 meblabs/fullstack-test
 melihcatal/vibench
 memezinga/memegeddon
@@ -151,6 +157,7 @@ mountain-creative/flask-application-map
 nabilkhan-01/CloudVault
 nareddyt/QuizLingo-Server
 nbharathfeb/gcp-apigateway
+nnehak/gcp-spring-cloud
 openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
@@ -163,6 +170,7 @@ pagopa/pn-ec
 paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
 pavankjadda/springboot-aws-s3
+pexip/os-python-azure
 pieterprovoost/s3ls
 plsplsme/Service-Account-Auth-Minimum-Project
 polleyg/gcp-dataflow-copy-bigquery
