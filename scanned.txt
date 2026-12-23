@@ -26,6 +26,7 @@ HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
 JGAntunes/cnv-renderfarm
+KnowArIoT/sensordata-reader
 LambdaTest/test-at-scale
 LouAnneSVTR/Social_Art_Network
 MakonDev/HQBot
@@ -62,6 +63,7 @@ aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 anand40090/hpa-vpa-ca
 apache/netbeans
+astronomer/astro-cli
 austinapatel/IOT-Parking-Detection
 aws-samples/multiple-account-cdk-cicd-pipeline
 aws/zone-aware-controllers-for-k8s
@@ -100,6 +102,7 @@ fly-apps/node-dictaphone
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
+genevieve/leftovers
 google-marketing-solutions/dgpulse
 gr4per/nmpi
 gsi-cyberjapan/tum
@@ -154,6 +157,7 @@ parallel75/AI_Truck
 pavankjadda/springboot-aws-s3
 pieterprovoost/s3ls
 polleyg/gcp-dataflow-copy-bigquery
+productivity-in-tech/pit_transcriptor_amazon
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 reddragonnm/shipathon
