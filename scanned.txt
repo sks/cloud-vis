@@ -23,6 +23,7 @@ Gar1ton/Knowledge-Arch
 Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatformTraining/cpb201-dataflow
+GoogleCloudSamples/client-library-samples
 HID-Web/hid-web-be
 HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
@@ -31,6 +32,7 @@ ImCuriosity/pet_behavior_app
 InnovacionApplusCaribe/cloudhub
 Iter-X/Iter-X
 JGAntunes/cnv-renderfarm
+Jlightdevops/gooogle-cloud-java
 KnowArIoT/sensordata-reader
 LambdaTest/test-at-scale
 LeanerCloud/aws-ipv4-cost-viewer
@@ -42,11 +44,13 @@ PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
+PippoSwe/AJarvis-Google-Functions
 ProjPossibility/MapEnlarge
 PumpkinSeed/heimdall-vendor
 SJSU272LabS17/Project-Team-22
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
+ScullWM/chart-to-aws
 SmartGiftEngineering/ssm-output-to-s3
 ThreatResponse/serverless-observatory
 Vardhan0257/security-policy-attack-path-analysis
@@ -108,6 +112,7 @@ dn0/CloudStatusPage
 dromara/domain-admin
 drone-plugins/drone-s3-sync
 dstrockis/did-enterprise-agent
+eHanlin/event-refbook-mobile
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
@@ -121,6 +126,7 @@ fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 genevieve/leftovers
+glassechidna/dynamo
 gmr/env-aws-params
 google-marketing-solutions/dgpulse
 gr4per/nmpi
