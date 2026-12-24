@@ -9,15 +9,18 @@ Arunava-27/APIvideo
 AzureDoom/AzureCortex
 BhaktiDesaiB/serverless_forked
 BlackCaps24/core_java_project
+BlackbirdWorks/gopherstack
 CIRCLECI-GWP/db-back-up-schedule
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
 DamyanBG/real-estate-nodejs-be
+DanielOttodev/GoogleStorage-UploadTutorial
 DavidIstrati/DynamoDBHelpers
 DecSander/big-sister
 DeepikaReddy373/Merugu-Deepika_7999879
 Dloong/webpack-Azure-Blob
 Farhad-Davaripour/multi-modal-rag-backend
+Fcevalerio/MLOps_Project_AWS
 FelicienC/binancebot
 Gar1ton/Knowledge-Arch
 Genometric/hello-world-javascript-action
@@ -47,6 +50,7 @@ PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 PippoSwe/AJarvis-Google-Functions
 ProjPossibility/MapEnlarge
 PumpkinSeed/heimdall-vendor
+S7AGE/user-service
 SJSU272LabS17/Project-Team-22
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
@@ -200,12 +204,14 @@ reddragonnm/shipathon
 remko/cloudrun-slog
 rishabkumar7/gemini-langchain-rag
 rlworkgroup/benchmarks
+rodrigourquizo/Fraud_Detection_AI
 rpetrich/patrolaroid
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sar99/SPS20-HobbyMatcher
 satoryu/ExclusiveFunction
 securisec/cliam
+selefra/selefra-provider-aws
 sgarciac/fuego
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
@@ -231,6 +237,7 @@ tc/java-aws-mturk
 techdev-solutions/play-bookstore
 the-hideout/tarkov-data-manager
 thenielthevis/GATED
+thombuchi/ghost-google-cloud-storage
 tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
@@ -240,6 +247,7 @@ venu-gopal-myneni/aws_and_associates
 victoriadrake/simple-subscribe
 webdevops/azure-metrics-exporter
 wgpsec/cloudsword
+wz0405/mysqlBinLogCdc
 xiangshen-dk/monte-carlo-pi
 xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
