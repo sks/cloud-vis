@@ -8,12 +8,14 @@ Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
 AzureDoom/AzureCortex
 BhaktiDesaiB/serverless_forked
+BlackCaps24/core_java_project
 CIRCLECI-GWP/db-back-up-schedule
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
 DamyanBG/real-estate-nodejs-be
 DavidIstrati/DynamoDBHelpers
 DecSander/big-sister
+DeepikaReddy373/Merugu-Deepika_7999879
 Dloong/webpack-Azure-Blob
 Farhad-Davaripour/multi-modal-rag-backend
 FelicienC/binancebot
@@ -25,7 +27,9 @@ HID-Web/hid-web-be
 HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
+ImCuriosity/pet_behavior_app
 InnovacionApplusCaribe/cloudhub
+Iter-X/Iter-X
 JGAntunes/cnv-renderfarm
 KnowArIoT/sensordata-reader
 LambdaTest/test-at-scale
@@ -50,6 +54,7 @@ YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
 acidlemon/mirage-ecs
+actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 aigc-apps/PAI-RAG
 aj-arson/azure_search_rag
 alibabacloud-go/cdt-20210813
@@ -63,6 +68,7 @@ aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
+amiraar/wed-invitation
 anand40090/hpa-vpa-ca
 apache/netbeans
 astronomer/astro-cli
@@ -92,6 +98,7 @@ danmia/pcapdaemon
 deepin-community/golang-github-azure-azure-sdk-for-go
 deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
+devsapp/start-fc-kaniko
 devtbit/tg-scrapper
 divvun/lang-sme-ml-swe
 dn0/CloudStatusPage
@@ -193,6 +200,7 @@ shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
 sizovs/mustread-data
 sjinnovation/CollabAI
+smartsystemslab-uf/Citi_P3
 smithoss/gonymizer
 snarfed/oauth-dropins
 someone1/gcp-jwt-go
