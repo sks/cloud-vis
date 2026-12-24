@@ -68,6 +68,8 @@ aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
+aliyun/aliyun-log-java-sdk
+aliyun/gm-jsse
 amiraar/wed-invitation
 anand40090/hpa-vpa-ca
 apache/netbeans
@@ -81,6 +83,7 @@ ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
+chiragn888/Iris
 chrisbenincasa/berglas-node
 chrisissin/nana
 cis-famu/mid-term-project-Kalen1Shaw
@@ -107,6 +110,7 @@ drone-plugins/drone-s3-sync
 dstrockis/did-enterprise-agent
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
+eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 elucidate-ai/snuffle-scraper-enrichment-server
 ep-infosec/56_npm_electron
 ffxsam/virtual-s3-filesystem
@@ -129,6 +133,7 @@ hnm7877/Emaquis-Global
 hyphmongo/deepcurator
 insightlabs38-pixel/zeros3
 jenkinsci/azure-cli-plugin
+jeremylorino/gcp-dataprep-bigquery-twitter-stream
 jessfraz/s3server
 jkbcz/work-telegram-bot
 joaomoreno/gulp-azure-storage
@@ -184,6 +189,7 @@ polleyg/gcp-dataflow-copy-bigquery
 productivity-in-tech/pit_transcriptor_amazon
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
+rancher/aks-operator
 reddragonnm/shipathon
 remko/cloudrun-slog
 rishabkumar7/gemini-langchain-rag
@@ -209,6 +215,7 @@ ssumin6/Korean-TTS-Server
 stackshy/cloudemu
 stxapps/brace-server-worker
 suanju/easy-video-net
+sunilshenoy/image-resize-googlecloud
 sxvcode/healthguard-ai-assistant
 syndbg/webpack-google-cloud-storage-plugin
 szanata/lambda-toolkit
@@ -225,6 +232,7 @@ umavanth21/terraform-aws-ec2-instance
 vedgaidhani/azure-ai-103-labs
 venu-gopal-myneni/aws_and_associates
 victoriadrake/simple-subscribe
+webdevops/azure-metrics-exporter
 wgpsec/cloudsword
 xiangshen-dk/monte-carlo-pi
 xitongsys/parquet-go-source
