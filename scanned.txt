@@ -54,6 +54,7 @@ PippoSwe/AJarvis-Google-Functions
 ProjPossibility/MapEnlarge
 PumpkinSeed/heimdall-vendor
 S7AGE/user-service
+SAPikachu/amae-koromo-scripts
 SJSU272LabS17/Project-Team-22
 SaiNageswarS/go-api-boot
 SamShoberWork/SamShober-New-JVL-GitHubAction
@@ -70,6 +71,7 @@ acidlemon/mirage-ecs
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 aigc-apps/PAI-RAG
 aj-arson/azure_search_rag
+alexandersimoes/google-cloud-storage-node-boilerplate
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
@@ -101,6 +103,7 @@ charendt/azure-ai-evaluation-kickstarter
 chiragn888/Iris
 chrisbenincasa/berglas-node
 chrisissin/nana
+ciandt-d1/cvtool-image-hashes
 cis-famu/mid-term-project-Kalen1Shaw
 cloud-barista/mc-data-manager
 cloudspannerecosystem/spool
@@ -135,6 +138,7 @@ ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
+fmachado091/spring-cloud-gcp-pubsub-example
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
@@ -187,8 +191,10 @@ microsoft/semantic-kernel-java
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
+monzo/etcd3-bootstrap
 moonking211/python
 mountain-creative/flask-application-map
+naav97/Desarrollo-de-software-en-la-nube
 nabilkhan-01/CloudVault
 nareddyt/QuizLingo-Server
 nbharathfeb/gcp-apigateway
@@ -218,6 +224,7 @@ ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rancher/aks-operator
 reddragonnm/shipathon
 remko/cloudrun-slog
+rescribe/bookpipeline
 rishabkumar7/gemini-langchain-rag
 rlworkgroup/benchmarks
 rodrigourquizo/Fraud_Detection_AI
@@ -263,6 +270,7 @@ venu-gopal-myneni/aws_and_associates
 victoriadrake/simple-subscribe
 webdevops/azure-metrics-exporter
 wgpsec/cloudsword
+williamtrindade/google-cloud-spring-boot-microservices-course
 wz0405/mysqlBinLogCdc
 xiangshen-dk/monte-carlo-pi
 xitongsys/parquet-go-source
