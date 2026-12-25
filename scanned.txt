@@ -56,6 +56,7 @@ SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
 SmartGiftEngineering/ssm-output-to-s3
+TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
 Vardhan0257/security-policy-attack-path-analysis
 YasiruRandika/Form-Analyzer
@@ -122,6 +123,7 @@ eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 elucidate-ai/snuffle-scraper-enrichment-server
 ep-infosec/56_npm_electron
+equinor/flowify-component-google-bucket
 ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
@@ -129,6 +131,7 @@ fly-apps/node-dictaphone
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
+gcwiley/bookshelf-app-server
 genevieve/leftovers
 glassechidna/dynamo
 gmr/env-aws-params
@@ -142,6 +145,7 @@ hhhminme/kpu_sandol_team
 hnm7877/Emaquis-Global
 hyphmongo/deepcurator
 insightlabs38-pixel/zeros3
+jamesmedice/Spring-Boot-GCP-BigQuery
 jenkinsci/azure-cli-plugin
 jeremylorino/gcp-dataprep-bigquery-twitter-stream
 jessfraz/s3server
@@ -154,6 +158,7 @@ justwatchcom/sql_exporter
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
 kubernetes/autoscaler
+kumar385/gcppubsub
 kunaldeshpande2004/CV-Project
 lalascenepacks/lala-scene-packs
 lbolanos/ast-gspeech
@@ -175,6 +180,7 @@ microsoft/semantic-kernel-java
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
+moonking211/python
 mountain-creative/flask-application-map
 nabilkhan-01/CloudVault
 nareddyt/QuizLingo-Server
@@ -187,10 +193,12 @@ oracle/oci-go-sdk
 oracle/oci-java-sdk
 oracle/oci-service-operator
 oracle/terraform-provider-oci
+otiai10/amesh-bot
 pagopa/idpay-ranker
 pagopa/pn-ec
 paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
+patnaikshekhar/KEDA-GCP-PubSub-Sample
 pavankjadda/springboot-aws-s3
 pexip/os-python-azure
 pieterprovoost/s3ls
