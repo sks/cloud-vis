@@ -3,9 +3,12 @@
 0fatal/laf-oss-upload
 78/tenbox
 AbiramiSukumaran/adk-renovation-agent
+AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
+Avradip08/spring-boot-aws
+Azure/rg-cleanup
 AzureDoom/AzureCortex
 BhaktiDesaiB/serverless_forked
 BlackCaps24/core_java_project
@@ -52,6 +55,7 @@ ProjPossibility/MapEnlarge
 PumpkinSeed/heimdall-vendor
 S7AGE/user-service
 SJSU272LabS17/Project-Team-22
+SaiNageswarS/go-api-boot
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
@@ -72,6 +76,7 @@ alibabacloud-go/eflo-20220530
 alibabacloud-go/servicecatalog-20210901
 alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-bailian-demo
+aliyun/alibabacloud-dms-mcp-server
 aliyun/alibabacloud-kms-python-sdk
 aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-cli
@@ -90,6 +95,7 @@ awslabs/amazon-s3-tar-tool
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
+c-w/boardgames
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
 chiragn888/Iris
@@ -114,6 +120,7 @@ devsapp/start-fc-kaniko
 devtbit/tg-scrapper
 divvun/lang-sme-ml-swe
 dn0/CloudStatusPage
+do5do/funding
 dromara/domain-admin
 drone-plugins/drone-s3-sync
 dstrockis/did-enterprise-agent
@@ -185,6 +192,7 @@ mountain-creative/flask-application-map
 nabilkhan-01/CloudVault
 nareddyt/QuizLingo-Server
 nbharathfeb/gcp-apigateway
+niranjan-prathap-tj/node-js-app
 nnehak/gcp-spring-cloud
 openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
