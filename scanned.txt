@@ -14,6 +14,7 @@ BhaktiDesaiB/serverless_forked
 BlackCaps24/core_java_project
 BlackbirdWorks/gopherstack
 CIRCLECI-GWP/db-back-up-schedule
+Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
 DamyanBG/real-estate-nodejs-be
@@ -87,6 +88,7 @@ aliyun/aliyun-datahub-sdk-python
 aliyun/aliyun-log-java-sdk
 aliyun/gm-jsse
 amiraar/wed-invitation
+ammbra/interactive-ai-holograms
 anand40090/hpa-vpa-ca
 apache/netbeans
 astronomer/astro-cli
@@ -132,6 +134,7 @@ ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 elucidate-ai/snuffle-scraper-enrichment-server
+emicklei/parzello
 ep-infosec/56_npm_electron
 equinor/flowify-component-google-bucket
 ffxsam/virtual-s3-filesystem
@@ -139,6 +142,7 @@ figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
 fmachado091/spring-cloud-gcp-pubsub-example
+fronteers/fronteers-conference
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
@@ -151,6 +155,7 @@ gr4per/nmpi
 gsi-cyberjapan/tum
 hamukazu/primenumber_bot
 hangxie/parquet-tools
+harshuljain13/HackNYU-2020
 helix-collective/spanner-dml-mutations-examples
 hhhminme/kpu_sandol_team
 hnm7877/Emaquis-Global
@@ -173,6 +178,7 @@ kumar385/gcppubsub
 kunaldeshpande2004/CV-Project
 lalascenepacks/lala-scene-packs
 lbolanos/ast-gspeech
+lborie/pere-bodul
 lhagemann/jenkins-oci-plugin
 libaibaia/cloudSec
 lokesh/pinback
@@ -196,6 +202,7 @@ moonking211/python
 mountain-creative/flask-application-map
 naav97/Desarrollo-de-software-en-la-nube
 nabilkhan-01/CloudVault
+napoles-uach/test
 nareddyt/QuizLingo-Server
 nbharathfeb/gcp-apigateway
 niranjan-prathap-tj/node-js-app
