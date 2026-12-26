@@ -45,6 +45,7 @@ KnowArIoT/sensordata-reader
 LambdaTest/test-at-scale
 LeanerCloud/aws-ipv4-cost-viewer
 LouAnneSVTR/Social_Art_Network
+Luke-Rogerson/examplesentences
 MakonDev/HQBot
 Mickyxing/aliyundns
 NBISweden/bp-dod-sda-gateway
@@ -92,8 +93,10 @@ aliyun/gm-jsse
 amiraar/wed-invitation
 ammbra/interactive-ai-holograms
 anand40090/hpa-vpa-ca
+andre-fu/FoodEase
 apache/netbeans
 astronomer/astro-cli
+atjiu/pybbs
 austinapatel/IOT-Parking-Detection
 aws-samples/multiple-account-cdk-cicd-pipeline
 aws/zone-aware-controllers-for-k8s
@@ -101,6 +104,7 @@ awslabs/amazon-s3-tar-tool
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 berlioz-the/samples
+bryonbean/i-bow-to-the-buddha-in-you
 c-w/boardgames
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
@@ -186,6 +190,7 @@ lborie/pere-bodul
 lhagemann/jenkins-oci-plugin
 libaibaia/cloudSec
 lokesh/pinback
+looshlee/cilium
 lpsAI/AITranslator-Backend
 madani301/PPE-Detection-AWS-Rekognition
 magodo/aztft
@@ -211,6 +216,7 @@ nareddyt/QuizLingo-Server
 nbharathfeb/gcp-apigateway
 niranjan-prathap-tj/node-js-app
 nnehak/gcp-spring-cloud
+nraiden/clone-interpreter
 openshift/cloud-credential-operator
 oracle-samples/modern-app-dev
 oracle/aidataplatform-sdk
@@ -223,6 +229,7 @@ pagopa/idpay-ranker
 pagopa/pn-ec
 paihari/multi-cloud-low-code-controller
 parallel75/AI_Truck
+parse-community/parse-server-gcs-adapter
 patnaikshekhar/KEDA-GCP-PubSub-Sample
 pavankjadda/springboot-aws-s3
 pexip/os-python-azure
@@ -282,6 +289,7 @@ vedgaidhani/azure-ai-103-labs
 venu-gopal-myneni/aws_and_associates
 victoriadrake/simple-subscribe
 webdevops/azure-metrics-exporter
+wepe/O2O-Coupon-Usage-Forecast
 wgpsec/cloudsword
 williamtrindade/google-cloud-spring-boot-microservices-course
 wz0405/mysqlBinLogCdc
