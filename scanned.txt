@@ -17,6 +17,7 @@ CIRCLECI-GWP/db-back-up-schedule
 Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
+DP6/penguin-datalayer-collect
 DamyanBG/real-estate-nodejs-be
 DanielOttodev/GoogleStorage-UploadTutorial
 DavidIstrati/DynamoDBHelpers
@@ -86,6 +87,7 @@ aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 aliyun/aliyun-log-java-sdk
+aliyun/aliyun-odps-jdbc
 aliyun/gm-jsse
 amiraar/wed-invitation
 ammbra/interactive-ai-holograms
@@ -128,6 +130,7 @@ dn0/CloudStatusPage
 do5do/funding
 dromara/domain-admin
 drone-plugins/drone-s3-sync
+drop-out/Tianchi-Wifi-Positioning
 dstrockis/did-enterprise-agent
 eHanlin/event-refbook-mobile
 ed-donner/alex
@@ -150,6 +153,7 @@ gcwiley/bookshelf-app-server
 genevieve/leftovers
 glassechidna/dynamo
 gmr/env-aws-params
+go-sicky/sicky
 google-marketing-solutions/dgpulse
 gr4per/nmpi
 gsi-cyberjapan/tum
@@ -255,8 +259,10 @@ someone1/gcp-jwt-go
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
 stackshy/cloudemu
+storatus/react-education-app
 stxapps/brace-server-worker
 suanju/easy-video-net
+sunergos-ro/scrappy
 sunilshenoy/image-resize-googlecloud
 sxvcode/healthguard-ai-assistant
 syndbg/webpack-google-cloud-storage-plugin
