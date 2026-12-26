@@ -1,6 +1,8 @@
 # Repos the cce-scan workflow has already selected.
 # Random runs skip these. One owner/repo per line.
 0fatal/laf-oss-upload
+2026-Gerbera/gerbera-deploy-ai
+23456-Tony-Larrea/aws3-nodejs
 78/tenbox
 AbiramiSukumaran/adk-renovation-agent
 AlibabaCloudDocs/llm_learning
@@ -64,6 +66,7 @@ SaiNageswarS/go-api-boot
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
+Skyscanner/kms-issuer
 SmartGiftEngineering/ssm-output-to-s3
 TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
@@ -103,6 +106,7 @@ astronomer/astro-cli
 atjiu/pybbs
 austinapatel/IOT-Parking-Detection
 aws-samples/multiple-account-cdk-cicd-pipeline
+aws-solutions-library-samples/guidance-for-media2cloud-on-aws
 aws/zone-aware-controllers-for-k8s
 awslabs/amazon-s3-tar-tool
 awspring/spring-cloud-aws
@@ -144,6 +148,8 @@ eHanlin/event-refbook-mobile
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
+ekim197711/springboot-pubsub
+eleven26/goss
 elucidate-ai/snuffle-scraper-enrichment-server
 emicklei/parzello
 ep-infosec/56_npm_electron
@@ -269,6 +275,7 @@ smartsystemslab-uf/Citi_P3
 smithoss/gonymizer
 snarfed/oauth-dropins
 soberm/distributed-systems-engineering
+solacese/solace-gcppubsub-connector
 someone1/gcp-jwt-go
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
@@ -306,5 +313,6 @@ xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
+zcemycl/aws-serverless-ddns-terraform
 zhuzhaoyun/Molio
 zphelps/eta-ruby
