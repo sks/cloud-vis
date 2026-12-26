@@ -10,6 +10,7 @@ Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
 Avradip08/spring-boot-aws
+Ayushjadhav05/Hotel-Management-System
 Azure/rg-cleanup
 AzureDoom/AzureCortex
 BhaktiDesaiB/serverless_forked
@@ -50,6 +51,7 @@ LouAnneSVTR/Social_Art_Network
 Luke-Rogerson/examplesentences
 MakonDev/HQBot
 Mickyxing/aliyundns
+MirzaSufiyan/Team-Spark-fire-alert
 NBISweden/bp-dod-sda-gateway
 Nurfaizo/ml-web-api-service
 PRX/stream-recorder
@@ -68,6 +70,7 @@ Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
 Skyscanner/kms-issuer
 SmartGiftEngineering/ssm-output-to-s3
+Songmu/ecschedule
 TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
 TouchBistro/aws-ccp-go
@@ -160,6 +163,7 @@ filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
 fmachado091/spring-cloud-gcp-pubsub-example
 fronteers/fronteers-conference
+fujiwara/cfft
 fujiwara/lambroll
 gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
@@ -184,6 +188,7 @@ jenkinsci/azure-cli-plugin
 jeremylorino/gcp-dataprep-bigquery-twitter-stream
 jessfraz/s3server
 jhh/dyndns
+jjconceptos/weddingPage1
 jkbcz/work-telegram-bot
 joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
@@ -285,6 +290,7 @@ stxapps/brace-server-worker
 suanju/easy-video-net
 sunergos-ro/scrappy
 sunilshenoy/image-resize-googlecloud
+susom/ourvoice_ffmpeg_api
 sxvcode/healthguard-ai-assistant
 syndbg/webpack-google-cloud-storage-plugin
 szanata/lambda-toolkit
@@ -297,6 +303,7 @@ thenielthevis/GATED
 thombuchi/ghost-google-cloud-storage
 tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
+triona6/genai-workshop
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 umavanth21/terraform-aws-ec2-instance
 vedgaidhani/azure-ai-103-labs
@@ -313,6 +320,7 @@ xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
+yanivharpaz/basic_avatar_web
 zcemycl/aws-serverless-ddns-terraform
 zhuzhaoyun/Molio
 zphelps/eta-ruby
