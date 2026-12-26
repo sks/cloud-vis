@@ -49,6 +49,7 @@ Luke-Rogerson/examplesentences
 MakonDev/HQBot
 Mickyxing/aliyundns
 NBISweden/bp-dod-sda-gateway
+Nurfaizo/ml-web-api-service
 PRX/stream-recorder
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
@@ -66,6 +67,7 @@ ScullWM/chart-to-aws
 SmartGiftEngineering/ssm-output-to-s3
 TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
+TouchBistro/aws-ccp-go
 Vardhan0257/security-policy-attack-path-analysis
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
@@ -73,7 +75,9 @@ YouChenJun/CheckCdn
 acidlemon/mirage-ecs
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 aigc-apps/PAI-RAG
+aitorarjona/storage-lambdas
 aj-arson/azure_search_rag
+albertagung/jquery_admin_panel
 alexandersimoes/google-cloud-storage-node-boilerplate
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
@@ -173,6 +177,7 @@ jamesmedice/Spring-Boot-GCP-BigQuery
 jenkinsci/azure-cli-plugin
 jeremylorino/gcp-dataprep-bigquery-twitter-stream
 jessfraz/s3server
+jhh/dyndns
 jkbcz/work-telegram-bot
 joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
@@ -236,6 +241,7 @@ pexip/os-python-azure
 pieterprovoost/s3ls
 plsplsme/Service-Account-Auth-Minimum-Project
 polleyg/gcp-dataflow-copy-bigquery
+pramodbiligiri/paper-audio
 productivity-in-tech/pit_transcriptor_amazon
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
@@ -262,6 +268,7 @@ sjinnovation/CollabAI
 smartsystemslab-uf/Citi_P3
 smithoss/gonymizer
 snarfed/oauth-dropins
+soberm/distributed-systems-engineering
 someone1/gcp-jwt-go
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
@@ -292,6 +299,7 @@ webdevops/azure-metrics-exporter
 wepe/O2O-Coupon-Usage-Forecast
 wgpsec/cloudsword
 williamtrindade/google-cloud-spring-boot-microservices-course
+wxy1203/AWS-Bedrck-FullStack
 wz0405/mysqlBinLogCdc
 xiangshen-dk/monte-carlo-pi
 xitongsys/parquet-go-source
