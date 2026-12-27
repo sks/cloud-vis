@@ -30,6 +30,7 @@ Dloong/webpack-Azure-Blob
 Farhad-Davaripour/multi-modal-rag-backend
 Fcevalerio/MLOps_Project_AWS
 FelicienC/binancebot
+GPA-Gruppo-Progetti-Avanzati-SRL/tpm-az-common
 Gar1ton/Knowledge-Arch
 Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
@@ -150,6 +151,7 @@ dstrockis/did-enterprise-agent
 eHanlin/event-refbook-mobile
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
+edubossa/spring-cloud-gcp-guestbook
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 ekim197711/springboot-pubsub
 eleven26/goss
@@ -157,6 +159,7 @@ elucidate-ai/snuffle-scraper-enrichment-server
 emicklei/parzello
 ep-infosec/56_npm_electron
 equinor/flowify-component-google-bucket
+erictrimbs/react-exercise-backend
 ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
@@ -183,6 +186,7 @@ hhhminme/kpu_sandol_team
 hnm7877/Emaquis-Global
 hyphmongo/deepcurator
 insightlabs38-pixel/zeros3
+ivanma9/dental-scheduler
 jamesmedice/Spring-Boot-GCP-BigQuery
 jenkinsci/azure-cli-plugin
 jeremylorino/gcp-dataprep-bigquery-twitter-stream
@@ -222,6 +226,7 @@ microsoft/semantic-kernel-java
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
+mondoohq/mql
 monzo/etcd3-bootstrap
 moonking211/python
 mountain-creative/flask-application-map
@@ -257,6 +262,7 @@ productivity-in-tech/pit_transcriptor_amazon
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rancher/aks-operator
+ravishanamina174/Pettah_Transit_Hub
 reddragonnm/shipathon
 remko/cloudrun-slog
 rescribe/bookpipeline
@@ -268,9 +274,11 @@ sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sar99/SPS20-HobbyMatcher
 satoryu/ExclusiveFunction
+saturnism/spring-petclinic-gcp
 securisec/cliam
 selefra/selefra-provider-aws
 sgarciac/fuego
+shresthasriv/MoodMap
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
