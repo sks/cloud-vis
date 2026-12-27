@@ -5,6 +5,7 @@
 23456-Tony-Larrea/aws3-nodejs
 78/tenbox
 AbiramiSukumaran/adk-renovation-agent
+Adventech/sabbath-school-reader
 AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
 Anupam912/Video_Transcoding_on_Cloud
@@ -64,6 +65,7 @@ PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
 PippoSwe/AJarvis-Google-Functions
 ProjPossibility/MapEnlarge
 PumpkinSeed/heimdall-vendor
+RajGuptaVips2025/k8s-learning
 S7AGE/user-service
 SAPikachu/amae-koromo-scripts
 SJSU272LabS17/Project-Team-22
@@ -71,6 +73,7 @@ SaiNageswarS/go-api-boot
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
+ShotaroMatsuya/learning-eks
 Skyscanner/kms-issuer
 SmartGiftEngineering/ssm-output-to-s3
 Songmu/ecschedule
@@ -79,6 +82,7 @@ TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
 TouchBistro/aws-ccp-go
 Vardhan0257/security-policy-attack-path-analysis
+VincentPhan03/ms_cci_
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
@@ -118,9 +122,11 @@ aws/zone-aware-controllers-for-k8s
 awslabs/amazon-s3-tar-tool
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
+baloise/functional-org-baloise
 berlioz-the/samples
 bryonbean/i-bow-to-the-buddha-in-you
 c-w/boardgames
+c3aidti/c3python
 canfieldjuan/ATLAS
 charendt/azure-ai-evaluation-kickstarter
 chiragn888/Iris
@@ -227,6 +233,7 @@ meblabs/fullstack-test
 melihcatal/vibench
 memezinga/memegeddon
 microsoft/semantic-kernel-java
+microsoftgraph/msgraph-snippets-java
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
@@ -297,6 +304,7 @@ someone1/gcp-jwt-go
 speleo-dev/eSpeleoSociety
 ssumin6/Korean-TTS-Server
 stackshy/cloudemu
+stevenhalase/firearch
 storatus/react-education-app
 stxapps/brace-server-worker
 suanju/easy-video-net
