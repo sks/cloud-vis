@@ -36,6 +36,7 @@ GTBitsOfGood/brain-exercise-analytics
 Gar1ton/Knowledge-Arch
 Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
+GoogleCloudPlatform/java-docs-samples
 GoogleCloudPlatformTraining/cpb201-dataflow
 GoogleCloudSamples/client-library-samples
 HID-Web/hid-web-be
@@ -74,6 +75,7 @@ SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
 ShotaroMatsuya/learning-eks
+Siddharthsavaliya/node-common_functionality
 Skyscanner/kms-issuer
 SmartGiftEngineering/ssm-output-to-s3
 Songmu/ecschedule
@@ -113,6 +115,7 @@ ammbra/interactive-ai-holograms
 anand40090/hpa-vpa-ca
 andre-fu/FoodEase
 apache/netbeans
+aqsa890/K8S
 astronomer/astro-cli
 atjiu/pybbs
 austinapatel/IOT-Parking-Detection
@@ -184,9 +187,11 @@ genevieve/leftovers
 glassechidna/dynamo
 gmr/env-aws-params
 go-sicky/sicky
+gomisbahh/codmod-web
 google-marketing-solutions/dgpulse
 gr4per/nmpi
 gsi-cyberjapan/tum
+hammad93/hurricane-agent
 hamukazu/primenumber_bot
 hangxie/parquet-tools
 harshuljain13/HackNYU-2020
@@ -227,6 +232,7 @@ magodo/aztft
 marufbelete/rxmdsite
 masmoudi-mehdi/crawler-validator
 massdriver-cloud/bloby
+mateusmuller/k8s-cluster-spinup
 mathiswelker/AI-chatbot
 mcksn/ibeere-api
 meblabs/fullstack-test
@@ -285,9 +291,11 @@ sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 sar99/SPS20-HobbyMatcher
 satoryu/ExclusiveFunction
+saturnism/spring-cloud-gcp-guestbook
 saturnism/spring-petclinic-gcp
 securisec/cliam
 selefra/selefra-provider-aws
+selefra/selefra-provider-oci
 sgarciac/fuego
 shresthasriv/MoodMap
 shshank9/oci-java-sdk
