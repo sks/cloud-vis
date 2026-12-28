@@ -8,6 +8,7 @@ AbiramiSukumaran/adk-renovation-agent
 Adventech/sabbath-school-reader
 AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
+Anning01/ComicTweets
 Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
 Avradip08/spring-boot-aws
@@ -17,6 +18,7 @@ AzureDoom/AzureCortex
 BhaktiDesaiB/serverless_forked
 BlackCaps24/core_java_project
 BlackbirdWorks/gopherstack
+C2FO/vfs
 CIRCLECI-GWP/db-back-up-schedule
 Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
@@ -31,6 +33,7 @@ Dloong/webpack-Azure-Blob
 Farhad-Davaripour/multi-modal-rag-backend
 Fcevalerio/MLOps_Project_AWS
 FelicienC/binancebot
+GML-FMGroup/open-creative-agent
 GPA-Gruppo-Progetti-Avanzati-SRL/tpm-az-common
 GTBitsOfGood/brain-exercise-analytics
 Gar1ton/Knowledge-Arch
@@ -45,6 +48,7 @@ HID-Web/hid-web-be
 HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
+ICEI-PUC-Minas-PMGCC-TI/ti-1-pmg-cc-t-20241-fios-de-bondade
 ImCuriosity/pet_behavior_app
 InnovacionApplusCaribe/cloudhub
 Iter-X/Iter-X
@@ -133,6 +137,7 @@ ayowilfred95/azure-qr-code-generator
 baloise/functional-org-baloise
 berlioz-the/samples
 bryonbean/i-bow-to-the-buddha-in-you
+buildkite/lifecycled
 c-w/boardgames
 c3aidti/c3python
 canfieldjuan/ATLAS
@@ -333,6 +338,7 @@ stxapps/brace-server-worker
 suanju/easy-video-net
 sunergos-ro/scrappy
 sunilshenoy/image-resize-googlecloud
+susheelkbhargav/bulk-ingestor
 susom/ourvoice_ffmpeg_api
 sxvcode/healthguard-ai-assistant
 syndbg/webpack-google-cloud-storage-plugin
@@ -347,12 +353,14 @@ thombuchi/ghost-google-cloud-storage
 tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
 triona6/genai-workshop
+triptechtravel/strapi-provider-upload-r2
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 umavanth21/terraform-aws-ec2-instance
 vaadin/directory
 vedgaidhani/azure-ai-103-labs
 venu-gopal-myneni/aws_and_associates
 victoriadrake/simple-subscribe
+vikasdimaniya/VidMetaStream
 weaveplatform/infraweave
 webdevops/azure-metrics-exporter
 wepe/O2O-Coupon-Usage-Forecast
