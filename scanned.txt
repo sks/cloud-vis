@@ -8,6 +8,7 @@ AbiramiSukumaran/adk-renovation-agent
 Adventech/sabbath-school-reader
 AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
+Anjan-05/SIH-
 Anning01/ComicTweets
 Anupam912/Video_Transcoding_on_Cloud
 Arunava-27/APIvideo
@@ -60,6 +61,7 @@ LambdaTest/test-at-scale
 LeanerCloud/aws-ipv4-cost-viewer
 LouAnneSVTR/Social_Art_Network
 Luke-Rogerson/examplesentences
+MIT-Shared-Origins/VisionAI-Rx
 MakonDev/HQBot
 Mickyxing/aliyundns
 MirzaSufiyan/Team-Spark-fire-alert
@@ -188,6 +190,7 @@ figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
 fly-apps/node-dictaphone
 fmachado091/spring-cloud-gcp-pubsub-example
+fmguerreiro/cloud-prime
 fronteers/fronteers-conference
 fujiwara/cfft
 fujiwara/lambroll
@@ -195,6 +198,7 @@ gaoshanj/microsoft-training-assistant-agent
 gcpug/hake
 gcwiley/bookshelf-app-server
 genevieve/leftovers
+gerdr-dev/gerdr
 glassechidna/dynamo
 gmr/env-aws-params
 go-sicky/sicky
@@ -208,6 +212,7 @@ hangxie/parquet-tools
 harshuljain13/HackNYU-2020
 helix-collective/spanner-dml-mutations-examples
 hhhminme/kpu_sandol_team
+hning86/ViennaTest
 hnm7877/Emaquis-Global
 hyphmongo/deepcurator
 insightlabs38-pixel/zeros3
@@ -223,6 +228,7 @@ jnan806/ddns-golang
 joaomoreno/gulp-azure-storage
 jsreport/jsreport-azure-storage
 jszwec/s3fs
+junhecui/sitespark
 junlianglu/twitter
 justwatchcom/sql_exporter
 jzavala-gonzalez/luma-estatus
@@ -365,10 +371,12 @@ weaveplatform/infraweave
 webdevops/azure-metrics-exporter
 wepe/O2O-Coupon-Usage-Forecast
 wgpsec/cloudsword
+wibd-ls/wibd-ls1
 williamtrindade/google-cloud-spring-boot-microservices-course
 wxy1203/AWS-Bedrck-FullStack
 wz0405/mysqlBinLogCdc
 xiangshen-dk/monte-carlo-pi
+xiaohh-me/greateme_ddns
 xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
