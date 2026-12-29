@@ -24,6 +24,7 @@ CIRCLECI-GWP/db-back-up-schedule
 Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
+DP6/media-quality
 DP6/penguin-datalayer-collect
 DamyanBG/real-estate-nodejs-be
 DanielOttodev/GoogleStorage-UploadTutorial
@@ -184,6 +185,8 @@ eduardoevaristoam/midia-indoor-pi4
 edubossa/spring-cloud-gcp-guestbook
 eins87/OCR-handwriting-form-data-extractor-using-Python-and-Google-cloud-Vision
 ekim197711/springboot-pubsub
+elastic/apm-aws-lambda
+elefeint/examples
 eleven26/goss
 elucidate-ai/snuffle-scraper-enrichment-server
 emicklei/parzello
@@ -216,6 +219,7 @@ hamukazu/primenumber_bot
 hangxie/parquet-tools
 harshuljain13/HackNYU-2020
 helix-collective/spanner-dml-mutations-examples
+henriblancke/neural-chat
 hhhminme/kpu_sandol_team
 hning86/ViennaTest
 hnm7877/Emaquis-Global
@@ -247,6 +251,7 @@ lbolanos/ast-gspeech
 lborie/pere-bodul
 lgbarn/kdiag
 lhagemann/jenkins-oci-plugin
+lhr0909/lipstick-db
 libaibaia/cloudSec
 lokesh/pinback
 looshlee/cilium
@@ -361,6 +366,8 @@ tadash10/aws_s3_bucket_security_checker.py
 tanlin2013/mbl
 tc/java-aws-mturk
 techdev-solutions/play-bookstore
+teknoir/node-red-teknoir-label-studio
+telophasehq/go-ocsf
 the-hideout/tarkov-data-manager
 thenielthevis/GATED
 thombuchi/ghost-google-cloud-storage
@@ -381,6 +388,7 @@ wepe/O2O-Coupon-Usage-Forecast
 wgpsec/cloudsword
 wibd-ls/wibd-ls1
 williamtrindade/google-cloud-spring-boot-microservices-course
+wonjun4149/KT_AIVLE_big_project
 wxy1203/AWS-Bedrck-FullStack
 wz0405/mysqlBinLogCdc
 xiangshen-dk/monte-carlo-pi
