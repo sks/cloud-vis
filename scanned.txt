@@ -59,6 +59,7 @@ KnowArIoT/sensordata-reader
 Kshitiz1403/Zoom-Recording-Downloader
 LambdaTest/test-at-scale
 LeanerCloud/aws-ipv4-cost-viewer
+LevInteractive/imageup
 LouAnneSVTR/Social_Art_Network
 Luke-Rogerson/examplesentences
 MIT-Shared-Origins/VisionAI-Rx
@@ -69,6 +70,7 @@ NBISweden/bp-dod-sda-gateway
 Nurfaizo/ml-web-api-service
 OtobongEmmanuel/Panason-Learning-Institute
 PRX/stream-recorder
+PacktPublishing/Azure-for-Developers-Third-Edition
 PacktPublishing/Database-Design-and-Modeling-with-Google-Cloud
 PacktPublishing/Java-Concurrency-and-Parallelism
 PacktPublishing/Modernizing-Applications-with-Google-Cloud-Platform
@@ -101,10 +103,12 @@ Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
 acidlemon/mirage-ecs
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
+ahmedivy/auctions
 aigc-apps/PAI-RAG
 aitorarjona/storage-lambdas
 aj-arson/azure_search_rag
 albertagung/jquery_admin_panel
+alertlogic/al-aws-collector-js
 alexandersimoes/google-cloud-storage-node-boilerplate
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
@@ -134,6 +138,7 @@ aws-samples/multiple-account-cdk-cicd-pipeline
 aws-solutions-library-samples/guidance-for-media2cloud-on-aws
 aws/zone-aware-controllers-for-k8s
 awslabs/amazon-s3-tar-tool
+awslabs/compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 baloise/functional-org-baloise
@@ -275,6 +280,7 @@ neuraltanh/MLOps-Databricks
 niranjan-prathap-tj/node-js-app
 nnehak/gcp-spring-cloud
 nraiden/clone-interpreter
+nvidia-cosmos/cosmos-transfer2.5
 open-c3/open-c3
 openshift/cloud-credential-operator
 openskeye/go-vss
@@ -295,6 +301,7 @@ pavankjadda/springboot-aws-s3
 pexip/os-python-azure
 pieterprovoost/s3ls
 pilcrowonpaper/basic-example.auth.pilcrowonpaper.com
+pirateandfox/qalatra
 plsplsme/Service-Account-Auth-Minimum-Project
 polleyg/gcp-dataflow-copy-bigquery
 pramodbiligiri/paper-audio
@@ -314,6 +321,7 @@ rpetrich/patrolaroid
 sagidM/s3-resizer
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
+salrashid123/gcpcompat-oidc
 sar99/SPS20-HobbyMatcher
 satoryu/ExclusiveFunction
 saturnism/spring-cloud-gcp-guestbook
