@@ -50,6 +50,7 @@ HID-Web/hid-web-be
 HLoc26/PROJECT_IT_1
 Hamzeh-Alafaghni/cloudvault-devops
 Health-Education-England/tis-trainee-sync
+Human3DAIGC/Textoon
 ICEI-PUC-Minas-PMGCC-TI/ti-1-pmg-cc-t-20241-fios-de-bondade
 ImCuriosity/pet_behavior_app
 InnovacionApplusCaribe/cloudhub
@@ -145,7 +146,9 @@ awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 baloise/functional-org-baloise
 berlioz-the/samples
+bgweber/StartupDataScience
 bosskongna/6610424009_is
+broadinstitute/cromwell-automation
 bryonbean/i-bow-to-the-buddha-in-you
 buildkite/lifecycled
 c-w/boardgames
@@ -219,6 +222,7 @@ gr4per/nmpi
 gsi-cyberjapan/tum
 hammad93/hurricane-agent
 hamukazu/primenumber_bot
+handu789/agile_reference
 hangxie/parquet-tools
 harshuljain13/HackNYU-2020
 helix-collective/spanner-dml-mutations-examples
@@ -262,6 +266,7 @@ lochuung/CareX
 lokesh/pinback
 looshlee/cilium
 lpsAI/AITranslator-Backend
+lurodrigo/firestore-clj
 madani301/PPE-Detection-AWS-Rekognition
 magodo/aztft
 marufbelete/rxmdsite
@@ -273,6 +278,7 @@ mcksn/ibeere-api
 meblabs/fullstack-test
 melihcatal/vibench
 memezinga/memegeddon
+mesosphere/konvoy-image-builder
 microsoft/semantic-kernel-java
 microsoftgraph/msgraph-snippets-java
 mizanmahi/upload-file-s3-sdk-v3
@@ -288,6 +294,7 @@ napoles-uach/test
 nareddyt/QuizLingo-Server
 nbharathfeb/gcp-apigateway
 neuraltanh/MLOps-Databricks
+newrelic/azure-vnet-flow-logs
 niranjan-prathap-tj/node-js-app
 nnehak/gcp-spring-cloud
 nraiden/clone-interpreter
@@ -405,6 +412,7 @@ xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
 yanivharpaz/basic_avatar_web
+youscan/go-azuremutex
 yuliiakorabelska/data-jdbc
 zalan159/virtual-site-datalake
 zcemycl/aws-serverless-ddns-terraform
