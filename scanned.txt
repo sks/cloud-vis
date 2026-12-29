@@ -126,6 +126,7 @@ aliyun/aliyun-datahub-sdk-python
 aliyun/aliyun-log-java-sdk
 aliyun/aliyun-odps-jdbc
 aliyun/gm-jsse
+alvarowolfx/gcloud-ota-arduino-update
 amiraar/wed-invitation
 ammbra/interactive-ai-holograms
 anand40090/hpa-vpa-ca
@@ -144,6 +145,7 @@ awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 baloise/functional-org-baloise
 berlioz-the/samples
+bosskongna/6610424009_is
 bryonbean/i-bow-to-the-buddha-in-you
 buildkite/lifecycled
 c-w/boardgames
@@ -193,6 +195,7 @@ emicklei/parzello
 ep-infosec/56_npm_electron
 equinor/flowify-component-google-bucket
 erictrimbs/react-exercise-backend
+fatkulnurk/foundation
 ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
@@ -225,8 +228,10 @@ hning86/ViennaTest
 hnm7877/Emaquis-Global
 hyphmongo/deepcurator
 insightlabs38-pixel/zeros3
+interledger4j/ilp-spsp-server
 ivanma9/dental-scheduler
 jamesmedice/Spring-Boot-GCP-BigQuery
+jckuester/awsls
 jenkinsci/azure-cli-plugin
 jeremylorino/gcp-dataprep-bigquery-twitter-stream
 jessfraz/s3server
@@ -253,6 +258,7 @@ lgbarn/kdiag
 lhagemann/jenkins-oci-plugin
 lhr0909/lipstick-db
 libaibaia/cloudSec
+lochuung/CareX
 lokesh/pinback
 looshlee/cilium
 lpsAI/AITranslator-Backend
@@ -311,6 +317,7 @@ plsplsme/Service-Account-Auth-Minimum-Project
 polleyg/gcp-dataflow-copy-bigquery
 pramodbiligiri/paper-audio
 productivity-in-tech/pit_transcriptor_amazon
+rakeshravi298/NutriBuddy
 rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rancher/aks-operator
@@ -398,6 +405,7 @@ xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
 yanivharpaz/basic_avatar_web
+yuliiakorabelska/data-jdbc
 zalan159/virtual-site-datalake
 zcemycl/aws-serverless-ddns-terraform
 zhuzhaoyun/Molio
