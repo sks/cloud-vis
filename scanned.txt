@@ -22,12 +22,14 @@ BlackCaps24/core_java_project
 BlackbirdWorks/gopherstack
 C2FO/vfs
 CIRCLECI-GWP/db-back-up-schedule
+CMEGroupPublic/CMESmartStreamonGCP-BinaryData
 CloudAceTW/s3_trigger_to_gcs
 Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
 DP6/media-quality
 DP6/penguin-datalayer-collect
+DaHuangQwQ/webook
 DamyanBG/real-estate-nodejs-be
 DanielOttodev/GoogleStorage-UploadTutorial
 DavidIstrati/DynamoDBHelpers
@@ -100,6 +102,7 @@ SmartGiftEngineering/ssm-output-to-s3
 Songmu/ecschedule
 Spartak95/devbooks-project
 StartHua/Comfyui_ALY
+SwastikAryal/Drive
 TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
 TouchBistro/aws-ccp-go
@@ -115,6 +118,7 @@ ahmedivy/auctions
 aigc-apps/PAI-RAG
 aitorarjona/storage-lambdas
 aj-arson/azure_search_rag
+ajsib/ajsibley-gallery
 albertagung/jquery_admin_panel
 alertlogic/al-aws-collector-js
 alexandersimoes/google-cloud-storage-node-boilerplate
@@ -125,6 +129,7 @@ alibabacloud-go/servicecatalog-20210901
 alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-bailian-demo
 aliyun/alibabacloud-dms-mcp-server
+aliyun/alibabacloud-kms-go-sdk
 aliyun/alibabacloud-kms-python-sdk
 aliyun/alibabacloud-oss-python-sdk-v2
 aliyun/alibabacloud-python-sdk-v2
@@ -209,6 +214,7 @@ eleven26/goss
 elucidate-ai/snuffle-scraper-enrichment-server
 emicklei/parzello
 ep-infosec/56_npm_electron
+equinor/equinor-trading-plotly-dash-template
 equinor/flowify-component-google-bucket
 erictrimbs/react-exercise-backend
 fatkulnurk/foundation
@@ -244,6 +250,7 @@ henriblancke/neural-chat
 hhhminme/kpu_sandol_team
 hning86/ViennaTest
 hnm7877/Emaquis-Global
+hubertgrzeskowiak/Azure--Infinite-Skies
 hyphmongo/deepcurator
 ingenerator/action-gcs-uploader
 insightlabs38-pixel/zeros3
@@ -335,6 +342,7 @@ parallel75/AI_Truck
 parse-community/parse-server-gcs-adapter
 patnaikshekhar/KEDA-GCP-PubSub-Sample
 pavankjadda/springboot-aws-s3
+pedro00dk/willow
 peter-tmc/scc2122
 pexip/os-python-azure
 pieterprovoost/s3ls
