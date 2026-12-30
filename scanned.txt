@@ -106,6 +106,7 @@ Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
 acidlemon/mirage-ecs
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
+adkham01/Docker-Kubernetes
 ahmedivy/auctions
 aigc-apps/PAI-RAG
 aitorarjona/storage-lambdas
@@ -121,6 +122,7 @@ alipay/antchain-openapi-prod-sdk
 aliyun/alibabacloud-bailian-demo
 aliyun/alibabacloud-dms-mcp-server
 aliyun/alibabacloud-kms-python-sdk
+aliyun/alibabacloud-oss-python-sdk-v2
 aliyun/alibabacloud-python-sdk-v2
 aliyun/aliyun-cli
 aliyun/aliyun-datahub-sdk-java
@@ -131,6 +133,7 @@ aliyun/gm-jsse
 alvarowolfx/gcloud-ota-arduino-update
 amiraar/wed-invitation
 ammbra/interactive-ai-holograms
+amrbassal98-ux/ibm-fullstack-monolith
 anand40090/hpa-vpa-ca
 andre-fu/FoodEase
 apache/netbeans
@@ -175,11 +178,13 @@ codenoid/temporar
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
 danmia/pcapdaemon
+datehoer/hot-rank-web
 deepin-community/golang-github-azure-azure-sdk-for-go
 deni12345/dae-services
 devasthali-os/eventstream-skipper-ii.java
 devsapp/start-fc-kaniko
 devtbit/tg-scrapper
+dharmarajrdr/DataShifter
 divvun/lang-sme-ml-swe
 dn0/CloudStatusPage
 do5do/funding
@@ -221,6 +226,7 @@ gmr/env-aws-params
 go-sicky/sicky
 gomisbahh/codmod-web
 google-marketing-solutions/dgpulse
+googleapis/java-vertexai
 gr4per/nmpi
 gsi-cyberjapan/tum
 hammad93/hurricane-agent
@@ -234,6 +240,7 @@ hhhminme/kpu_sandol_team
 hning86/ViennaTest
 hnm7877/Emaquis-Global
 hyphmongo/deepcurator
+ingenerator/action-gcs-uploader
 insightlabs38-pixel/zeros3
 interledger4j/ilp-spsp-server
 ivanma9/dental-scheduler
@@ -413,6 +420,7 @@ wxy1203/AWS-Bedrck-FullStack
 wz0405/mysqlBinLogCdc
 xiangshen-dk/monte-carlo-pi
 xiaohh-me/greateme_ddns
+xinshao926/nodejs-docs-samples
 xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
