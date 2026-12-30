@@ -66,6 +66,7 @@ LouAnneSVTR/Social_Art_Network
 Luke-Rogerson/examplesentences
 MIT-Shared-Origins/VisionAI-Rx
 MakonDev/HQBot
+ManawatuCoder/AIConvenienceAPI
 Mickyxing/aliyundns
 MirzaSufiyan/Team-Spark-fire-alert
 NBISweden/bp-dod-sda-gateway
@@ -145,8 +146,10 @@ awslabs/compliant-framework-for-federal-and-dod-workloads-in-aws-govcloud-us
 awspring/spring-cloud-aws
 ayowilfred95/azure-qr-code-generator
 baloise/functional-org-baloise
+bcgov/cas-cif
 berlioz-the/samples
 bgweber/StartupDataScience
+bitrise-io/bitrise-build-cache-cli
 bosskongna/6610424009_is
 broadinstitute/cromwell-automation
 bryonbean/i-bow-to-the-buddha-in-you
@@ -262,6 +265,7 @@ lgbarn/kdiag
 lhagemann/jenkins-oci-plugin
 lhr0909/lipstick-db
 libaibaia/cloudSec
+limes22/algorithm
 lochuung/CareX
 lokesh/pinback
 looshlee/cilium
@@ -269,6 +273,7 @@ lpsAI/AITranslator-Backend
 lurodrigo/firestore-clj
 madani301/PPE-Detection-AWS-Rekognition
 magodo/aztft
+malob/article-to-audio-cloud-function
 marufbelete/rxmdsite
 masmoudi-mehdi/crawler-validator
 massdriver-cloud/bloby
@@ -316,6 +321,7 @@ parallel75/AI_Truck
 parse-community/parse-server-gcs-adapter
 patnaikshekhar/KEDA-GCP-PubSub-Sample
 pavankjadda/springboot-aws-s3
+peter-tmc/scc2122
 pexip/os-python-azure
 pieterprovoost/s3ls
 pilcrowonpaper/basic-example.auth.pilcrowonpaper.com
