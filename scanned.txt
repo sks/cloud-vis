@@ -5,6 +5,7 @@
 23456-Tony-Larrea/aws3-nodejs
 78/tenbox
 AbiramiSukumaran/adk-renovation-agent
+AdamRussak/k8f
 Adventech/sabbath-school-reader
 AlibabaCloudDocs/llm_learning
 Alonso-del-Arte/toy-examples
@@ -21,6 +22,7 @@ BlackCaps24/core_java_project
 BlackbirdWorks/gopherstack
 C2FO/vfs
 CIRCLECI-GWP/db-back-up-schedule
+CloudAceTW/s3_trigger_to_gcs
 Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
 DEFRA/ffc-pay-submission
@@ -86,6 +88,7 @@ Rgveda/GolemQ
 S7AGE/user-service
 SAPikachu/amae-koromo-scripts
 SJSU272LabS17/Project-Team-22
+Sai-02/chat-app-backend
 SaiNageswarS/go-api-boot
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
@@ -95,6 +98,7 @@ Siddharthsavaliya/node-common_functionality
 Skyscanner/kms-issuer
 SmartGiftEngineering/ssm-output-to-s3
 Songmu/ecschedule
+Spartak95/devbooks-project
 StartHua/Comfyui_ALY
 TWCkaijin/TDX_proj
 ThreatResponse/serverless-observatory
@@ -178,6 +182,7 @@ codenoid/temporar
 daiiz/svg-screenshot-puppeteer
 dala00/cloud-storage-proxy
 danmia/pcapdaemon
+dansimpson/chronos
 datehoer/hot-rank-web
 deepin-community/golang-github-azure-azure-sdk-for-go
 deni12345/dae-services
@@ -254,6 +259,7 @@ jjconceptos/weddingPage1
 jkbcz/work-telegram-bot
 jnan806/ddns-golang
 joaomoreno/gulp-azure-storage
+jrashdi/azure_quick_review
 jsreport/jsreport-azure-storage
 jszwec/s3fs
 junhecui/sitespark
@@ -286,6 +292,7 @@ masmoudi-mehdi/crawler-validator
 massdriver-cloud/bloby
 mateusmuller/k8s-cluster-spinup
 mathiswelker/AI-chatbot
+mattbudiman/capstone-api-demo
 mcksn/ibeere-api
 meblabs/fullstack-test
 melihcatal/vibench
@@ -342,6 +349,7 @@ rakyll/go-sql-driver-spanner
 ramanaditya/Seasons-of-Serverless-Solution-Lovely-Ladoos
 rancher/aks-operator
 ravishanamina174/Pettah_Transit_Hub
+rayprastya/english-ai
 reaktor/pluspool-led-scrape-data
 reddragonnm/shipathon
 remko/cloudrun-slog
