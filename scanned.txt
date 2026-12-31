@@ -117,6 +117,7 @@ YouChenJun/CheckCdn
 acidlemon/mirage-ecs
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 adkham01/Docker-Kubernetes
+advaitk13/DukeML
 ahmedivy/auctions
 aigc-apps/PAI-RAG
 aitorarjona/storage-lambdas
@@ -222,6 +223,7 @@ ep-infosec/56_npm_electron
 equinor/equinor-trading-plotly-dash-template
 equinor/flowify-component-google-bucket
 erictrimbs/react-exercise-backend
+farrelprmn/rel.blue
 fatkulnurk/foundation
 ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
@@ -238,6 +240,7 @@ gcwiley/bookshelf-app-server
 genevieve/leftovers
 gerdr-dev/gerdr
 glassechidna/dynamo
+glassechidna/lambdalite3
 gmr/env-aws-params
 go-sicky/sicky
 golang/playground
@@ -277,11 +280,13 @@ jsreport/jsreport-azure-storage
 jszwec/s3fs
 junhecui/sitespark
 junlianglu/twitter
+just-chillin/ImageRunner
 justwatchcom/sql_exporter
 jzavala-gonzalez/luma-estatus
 kbhattac/coolretailer
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
+knqyf263/azaws
 kubernetes/autoscaler
 kumar385/gcppubsub
 kunaldeshpande2004/CV-Project
@@ -314,6 +319,7 @@ memezinga/memegeddon
 mesosphere/konvoy-image-builder
 microsoft/semantic-kernel-java
 microsoftgraph/msgraph-snippets-java
+midas95/langchain-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
 molly/follow-the-crypto-backend
