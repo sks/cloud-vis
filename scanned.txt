@@ -4,11 +4,14 @@
 2026-Gerbera/gerbera-deploy-ai
 23456-Tony-Larrea/aws3-nodejs
 78/tenbox
+ASHMEET555/BaraatDispatch
 AbiramiSukumaran/adk-renovation-agent
+AbiramiSukumaran/movie-score
 AbiramiSukumaran/spring-vision
 AdamRussak/k8f
 Adventech/sabbath-school-reader
 AlibabaCloudDocs/llm_learning
+AliyunContainerService/ack-ram-tool
 Alonso-del-Arte/toy-examples
 Anjan-05/SIH-
 Anning01/ComicTweets
@@ -24,6 +27,7 @@ BlackbirdWorks/gopherstack
 C2FO/vfs
 CIRCLECI-GWP/db-back-up-schedule
 CMEGroupPublic/CMESmartStreamonGCP-BinaryData
+CSingh26/quiz-app
 CloudAceTW/s3_trigger_to_gcs
 Coggle/s3-streamlogger
 ConnectAI-E/Feishu-Stablediffusion
@@ -114,6 +118,7 @@ VincentPhan03/ms_cci_
 YasiruRandika/Form-Analyzer
 Yehor-Kovalenko/EmergencyProject
 YouChenJun/CheckCdn
+ZangBean/manga-be
 acidlemon/mirage-ecs
 actions-marketplace-validations/SmartGiftEngineering_ssm-output-to-s3
 adkham01/Docker-Kubernetes
@@ -142,6 +147,7 @@ aliyun/aliyun-datahub-sdk-java
 aliyun/aliyun-datahub-sdk-python
 aliyun/aliyun-log-java-sdk
 aliyun/aliyun-odps-jdbc
+aliyun/aliyun-pai-ab-go-sdk
 aliyun/gm-jsse
 alokedesai/Aloah
 alvarowolfx/gcloud-ota-arduino-update
@@ -293,6 +299,7 @@ kunaldeshpande2004/CV-Project
 lalascenepacks/lala-scene-packs
 lbolanos/ast-gspeech
 lborie/pere-bodul
+lemay-ai/Pythonizer
 lgbarn/kdiag
 lhagemann/jenkins-oci-plugin
 lhr0909/lipstick-db
@@ -322,6 +329,7 @@ microsoftgraph/msgraph-snippets-java
 midas95/langchain-chatbot
 mizanmahi/upload-file-s3-sdk-v3
 mlabouardy/komiser
+mohanmwraj/Forward-Deployed-Engineer-FDE-Validated---AWS
 molly/follow-the-crypto-backend
 mondoohq/mql
 monzo/etcd3-bootstrap
