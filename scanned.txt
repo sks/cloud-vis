@@ -82,6 +82,7 @@ Mickyxing/aliyundns
 MilonPL/ytget
 MirzaSufiyan/Team-Spark-fire-alert
 NBISweden/bp-dod-sda-gateway
+Nishikanta059/Mobile-based-GeoAI-Framework-for-Plant-Leaf-Classification-Geotagging-A-Systematic-Analysis
 Nurfaizo/ml-web-api-service
 OtobongEmmanuel/Panason-Learning-Institute
 PRX/stream-recorder
@@ -98,6 +99,7 @@ RajGuptaVips2025/k8s-learning
 Rgveda/GolemQ
 S7AGE/user-service
 SAPikachu/amae-koromo-scripts
+SERC-Fd-Cloud-Fun/Python-Web-App-Blob-Storage
 SJSU272LabS17/Project-Team-22
 Sai-02/chat-app-backend
 SaiNageswarS/go-api-boot
@@ -151,6 +153,8 @@ aliyun/aliyun-datahub-sdk-python
 aliyun/aliyun-log-java-sdk
 aliyun/aliyun-odps-jdbc
 aliyun/aliyun-pai-ab-go-sdk
+aliyun/aliyun-tsdb-java-sdk
+aliyun/fc-docker
 aliyun/gm-jsse
 alokedesai/Aloah
 alvarowolfx/gcloud-ota-arduino-update
@@ -252,6 +256,7 @@ gcwiley/bookshelf-app-server
 genevieve/leftovers
 gerdr-dev/gerdr
 glassechidna/dynamo
+glassechidna/lambdaeip
 glassechidna/lambdalite3
 gmr/env-aws-params
 go-sicky/sicky
@@ -259,6 +264,7 @@ golang/playground
 gomisbahh/codmod-web
 google-marketing-solutions/dgpulse
 googleapis/java-vertexai
+gpessoni/petshop-bucket
 gr4per/nmpi
 gsi-cyberjapan/tum
 hammad93/hurricane-agent
@@ -302,6 +308,7 @@ knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
 knqyf263/azaws
 kubernetes/autoscaler
+kufu-ai/gocat
 kumar385/gcppubsub
 kunaldeshpande2004/CV-Project
 lalascenepacks/lala-scene-packs
@@ -400,6 +407,7 @@ sagidM/s3-resizer
 sakintoye/search-sdk-java-clone
 salimcodes/sentimentsanalysedbySalim
 salrashid123/gcpcompat-oidc
+sanikamal/ai-code-reviewer-deepseek
 sar99/SPS20-HobbyMatcher
 satoryu/ExclusiveFunction
 saturnism/spring-cloud-gcp-guestbook
