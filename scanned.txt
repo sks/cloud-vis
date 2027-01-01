@@ -44,10 +44,12 @@ Dloong/webpack-Azure-Blob
 Farhad-Davaripour/multi-modal-rag-backend
 Fcevalerio/MLOps_Project_AWS
 FelicienC/binancebot
+GAIA-X4PLC-AAD/azure-storage-upload
 GML-FMGroup/open-creative-agent
 GPA-Gruppo-Progetti-Avanzati-SRL/tpm-az-common
 GTBitsOfGood/brain-exercise-analytics
 Gar1ton/Knowledge-Arch
+GeekTrainer/sign-reading
 Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
 GoogleCloudPlatform/healthcare-data-harmonization
@@ -102,6 +104,7 @@ SaiNageswarS/go-api-boot
 SamShoberWork/SamShober-New-JVL-GitHubAction
 Sathyasri1/oci-java-sdk
 ScullWM/chart-to-aws
+Shailender-Youtube/Azure-AI-Agent-Bing
 ShotaroMatsuya/learning-eks
 Siddharthsavaliya/node-common_functionality
 Skyscanner/kms-issuer
@@ -404,6 +407,7 @@ saturnism/spring-petclinic-gcp
 securisec/cliam
 selefra/selefra-provider-aws
 selefra/selefra-provider-oci
+seoulcity/KOPIS_yesshow
 sgarciac/fuego
 shaq-bracu/NewProof
 shresthasriv/MoodMap
@@ -452,6 +456,7 @@ vaadin/directory
 vedgaidhani/azure-ai-103-labs
 venu-gopal-myneni/aws_and_associates
 victoriadrake/simple-subscribe
+vijaybalebail/AzOAuth2ADB
 vikasdimaniya/VidMetaStream
 weaveplatform/infraweave
 webdevops/azure-metrics-exporter
@@ -469,6 +474,7 @@ xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
+xusimr97/flover
 yangfuhai/jboot
 yanivharpaz/basic_avatar_web
 youscan/go-azuremutex
