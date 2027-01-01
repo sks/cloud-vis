@@ -5,6 +5,7 @@
 23456-Tony-Larrea/aws3-nodejs
 78/tenbox
 ASHMEET555/BaraatDispatch
+Aaryansi/rosereview-react
 AbiramiSukumaran/adk-renovation-agent
 AbiramiSukumaran/movie-score
 AbiramiSukumaran/spring-vision
@@ -78,6 +79,7 @@ Luke-Rogerson/examplesentences
 MIT-Shared-Origins/VisionAI-Rx
 MakonDev/HQBot
 ManawatuCoder/AIConvenienceAPI
+MehdiZonjy/firebase-storage-node-upload
 Mickyxing/aliyundns
 MilonPL/ytget
 MirzaSufiyan/Team-Spark-fire-alert
@@ -136,6 +138,7 @@ ajsib/ajsibley-gallery
 albertagung/jquery_admin_panel
 alertlogic/al-aws-collector-js
 alexandersimoes/google-cloud-storage-node-boilerplate
+alexolivier/flight2bq
 alibabacloud-go/cdt-20210813
 alibabacloud-go/computenest-20210601
 alibabacloud-go/eflo-20220530
@@ -166,6 +169,7 @@ andre-fu/FoodEase
 apache/netbeans
 aqsa890/K8S
 architagr/jobcrawler
+arianvp/webauthn-oidc
 astronomer/astro-cli
 atjiu/pybbs
 austinapatel/IOT-Parking-Detection
@@ -307,6 +311,7 @@ kbhattac/coolretailer
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
 knqyf263/azaws
+ktg010/Memorabiliacs
 kubernetes/autoscaler
 kufu-ai/gocat
 kumar385/gcppubsub
@@ -388,6 +393,7 @@ pirateandfox/qalatra
 plsplsme/Service-Account-Auth-Minimum-Project
 polleyg/gcp-dataflow-copy-bigquery
 pramodbiligiri/paper-audio
+prgrms-aibe-devcourse/AIBE4_Project2_Team3_3ntity_BE
 productivity-in-tech/pit_transcriptor_amazon
 rakeshravi298/NutriBuddy
 rakyll/go-sql-driver-spanner
@@ -422,6 +428,7 @@ shresthasriv/MoodMap
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
 sidhusidharth7075/HealthCare
+simmoe/react-blog-template
 sizovs/mustread-data
 sjinnovation/CollabAI
 smartsystemslab-uf/Citi_P3
@@ -453,6 +460,7 @@ teknoir/node-red-teknoir-label-studio
 telophasehq/go-ocsf
 the-hideout/tarkov-data-manager
 thenielthevis/GATED
+thomasdacosta/spring-boot-localstack
 thombuchi/ghost-google-cloud-storage
 tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
