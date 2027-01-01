@@ -158,6 +158,7 @@ anand40090/hpa-vpa-ca
 andre-fu/FoodEase
 apache/netbeans
 aqsa890/K8S
+architagr/jobcrawler
 astronomer/astro-cli
 atjiu/pybbs
 austinapatel/IOT-Parking-Detection
@@ -177,6 +178,7 @@ bosskongna/6610424009_is
 broadinstitute/cromwell-automation
 bryonbean/i-bow-to-the-buddha-in-you
 buildkite/lifecycled
+byungwoon-Jeon/azure-receipt-ocr-
 c-w/boardgames
 c3aidti/c3python
 canfieldjuan/ATLAS
@@ -229,6 +231,7 @@ ep-infosec/56_npm_electron
 equinor/equinor-trading-plotly-dash-template
 equinor/flowify-component-google-bucket
 erictrimbs/react-exercise-backend
+fakeNetflix/coinbase-repo-fenrir
 farrelprmn/rel.blue
 fatkulnurk/foundation
 ffxsam/virtual-s3-filesystem
@@ -262,6 +265,7 @@ hangxie/parquet-tools
 harshuljain13/HackNYU-2020
 helix-collective/spanner-dml-mutations-examples
 henriblancke/neural-chat
+herenereh/serverless-order-processing
 hhhminme/kpu_sandol_team
 hning86/ViennaTest
 hnm7877/Emaquis-Global
@@ -281,6 +285,7 @@ jjconceptos/weddingPage1
 jkbcz/work-telegram-bot
 jnan806/ddns-golang
 joaomoreno/gulp-azure-storage
+josehui/BBowl-API-Portal
 jrashdi/azure_quick_review
 jsreport/jsreport-azure-storage
 jszwec/s3fs
@@ -400,6 +405,7 @@ securisec/cliam
 selefra/selefra-provider-aws
 selefra/selefra-provider-oci
 sgarciac/fuego
+shaq-bracu/NewProof
 shresthasriv/MoodMap
 shshank9/oci-java-sdk
 shubhamns/nodejs-with-firebase-storage
@@ -463,10 +469,12 @@ xitongsys/parquet-go-source
 xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
+yangfuhai/jboot
 yanivharpaz/basic_avatar_web
 youscan/go-azuremutex
 yuliiakorabelska/data-jdbc
 zalan159/virtual-site-datalake
 zcemycl/aws-serverless-ddns-terraform
 zhuzhaoyun/Molio
+zhyocean/MyBlog
 zphelps/eta-ruby
