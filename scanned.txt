@@ -85,6 +85,7 @@ Mickyxing/aliyundns
 MilonPL/ytget
 MirzaSufiyan/Team-Spark-fire-alert
 NBISweden/bp-dod-sda-gateway
+Nidzj/spring-petclinic-microservices-gcp
 Nishikanta059/Mobile-based-GeoAI-Framework-for-Plant-Leaf-Classification-Geotagging-A-Systematic-Analysis
 Nurfaizo/ml-web-api-service
 OtobongEmmanuel/Panason-Learning-Institute
@@ -173,6 +174,7 @@ amrbassal98-ux/ibm-fullstack-monolith
 anand40090/hpa-vpa-ca
 andre-fu/FoodEase
 apache/netbeans
+apify/s3-node-20-bug-repro
 aqsa890/K8S
 architagr/jobcrawler
 arianvp/webauthn-oidc
@@ -207,6 +209,7 @@ chrisissin/nana
 ciandt-d1/cvtool-image-hashes
 cis-famu/mid-term-project-Kalen1Shaw
 cloud-barista/mc-data-manager
+cloudspannerecosystem/spanner-change-streams-tail
 cloudspannerecosystem/spanner-dump
 cloudspannerecosystem/spool
 cmendible/go.samples
@@ -252,6 +255,7 @@ erictrimbs/react-exercise-backend
 fakeNetflix/coinbase-repo-fenrir
 farrelprmn/rel.blue
 fatkulnurk/foundation
+fazrul96/spring-boot-portfolio
 ffxsam/virtual-s3-filesystem
 figma/terraform-provider-aws-4-49-0
 filip-fabijanec/DanceArena
@@ -394,6 +398,7 @@ parse-community/parse-server-gcs-adapter
 patnaikshekhar/KEDA-GCP-PubSub-Sample
 pavankjadda/springboot-aws-s3
 pedro00dk/willow
+pedromonteir01/ServiceDesk-backend
 peter-tmc/scc2122
 pettermk/plotly-dash-example
 pexip/os-python-azure
@@ -505,6 +510,7 @@ xlang-ai/CUA-Gym
 xnx3/xnx3
 xops-infra/go-dingtalk-sdk-wrapper
 xusimr97/flover
+y0c/festa-notify
 yangfuhai/jboot
 yanivharpaz/basic_avatar_web
 youscan/go-azuremutex
