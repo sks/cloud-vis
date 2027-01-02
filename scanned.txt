@@ -53,6 +53,7 @@ Gar1ton/Knowledge-Arch
 GeekTrainer/sign-reading
 Genometric/hello-world-javascript-action
 GoogleCloudPlatform/alloydb-go-connector
+GoogleCloudPlatform/dcm2bq
 GoogleCloudPlatform/healthcare-data-harmonization
 GoogleCloudPlatform/java-docs-samples
 GoogleCloudPlatform/spring-cloud-gcp
@@ -159,6 +160,7 @@ aliyun/aliyun-pai-ab-go-sdk
 aliyun/aliyun-tsdb-java-sdk
 aliyun/fc-docker
 aliyun/gm-jsse
+aliyunmq/mq-http-samples
 alokedesai/Aloah
 alvarowolfx/gcloud-ota-arduino-update
 amiraar/wed-invitation
@@ -227,6 +229,7 @@ dromara/domain-admin
 drone-plugins/drone-s3-sync
 drop-out/Tianchi-Wifi-Positioning
 dstrockis/did-enterprise-agent
+duckrun/odps_book
 eHanlin/event-refbook-mobile
 ed-donner/alex
 eduardoevaristoam/midia-indoor-pi4
@@ -307,6 +310,7 @@ junlianglu/twitter
 just-chillin/ImageRunner
 justwatchcom/sql_exporter
 jzavala-gonzalez/luma-estatus
+kayac/sqsjkr
 kbhattac/coolretailer
 knowledgefactory4u/spring-boot-azure-cosmos-db-sql-api-crud
 knownasilya/ember-cli-deploy-gcloud-storage
@@ -343,6 +347,7 @@ mcksn/ibeere-api
 meblabs/fullstack-test
 melihcatal/vibench
 memezinga/memegeddon
+mescam/rainbow-cloud-hackers-attack
 mesosphere/konvoy-image-builder
 microsoft/semantic-kernel-java
 microsoftgraph/msgraph-snippets-java
@@ -415,6 +420,7 @@ salimcodes/sentimentsanalysedbySalim
 salrashid123/gcpcompat-oidc
 sanikamal/ai-code-reviewer-deepseek
 sar99/SPS20-HobbyMatcher
+sararob/video-intelligence-demo
 satoryu/ExclusiveFunction
 saturnism/spring-cloud-gcp-guestbook
 saturnism/spring-petclinic-gcp
@@ -460,12 +466,14 @@ teknoir/node-red-teknoir-label-studio
 telophasehq/go-ocsf
 the-hideout/tarkov-data-manager
 thenielthevis/GATED
+theplant/oidc2aws
 thomasdacosta/spring-boot-localstack
 thombuchi/ghost-google-cloud-storage
 tink-crypto/tink-java-gcpkms
 tomazfernandes/sqs-load-test
 triona6/genai-workshop
 triptechtravel/strapi-provider-upload-r2
+trufflesecurity/trufflehog-github-actions-example
 uk-gov-mirror/ONSdigital.aims-create-address.replaced.2026-09-03
 umavanth21/terraform-aws-ec2-instance
 vaadin/directory
